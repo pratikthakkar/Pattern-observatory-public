@@ -1,0 +1,12 @@
+name: Simulation solution
+description: Submit a simulation case solution
+labels: [simulation]
+body:
+  - type: input
+    id: case
+    attributes: {label: Case}
+    validations: {required: true}
+  - type: textarea
+    id: solution
+    attributes: {label: Solution, description: Signal, control, threshold, false-positive/negative cost, delivery, verification, falsification}
+    validations: {required: true}

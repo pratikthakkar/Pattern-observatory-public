@@ -1,0 +1,16 @@
+name: Hypothesis audit
+description: Propose or audit a hypothesis
+labels: [hypothesis]
+body:
+  - type: textarea
+    id: claim
+    attributes: {label: Exact claim, description: One sentence. What would prove it wrong?}
+    validations: {required: true}
+  - type: textarea
+    id: evidence
+    attributes: {label: Evidence for and against, description: Sources, dates, methods, limits, confounders}
+    validations: {required: true}
+  - type: textarea
+    id: test
+    attributes: {label: Smallest next test, description: Free/cheapest first; safety and cost}
+    validations: {required: true}

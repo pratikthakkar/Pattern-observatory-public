@@ -1,0 +1,12 @@
+name: Paper / data audit
+description: Audit a paper, dataset or claim
+labels: [evidence]
+body:
+  - type: input
+    id: source
+    attributes: {label: Source link / DOI}
+    validations: {required: true}
+  - type: textarea
+    id: audit
+    attributes: {label: Audit, description: Claim, method, population/model, effect, limits, licence/provenance, verdict}
+    validations: {required: true}
