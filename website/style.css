@@ -38,3 +38,6 @@ footer strong{color:var(--text)}
  .menu{display:block}.nav nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--navy2);padding:16px 20px;border-bottom:1px solid var(--line)}
  .nav nav.open{display:flex}.btn{padding:12px 20px}
 }
+
+.hero-img{width:100%;border-radius:22px;border:1px solid var(--line);display:block;box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.card-img{width:100%;aspect-ratio:640/551;object-fit:cover;border-radius:12px;display:block;margin:6px 0 14px}
