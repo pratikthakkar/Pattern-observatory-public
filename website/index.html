@@ -1,12 +1,147 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pattern Observatory — Cancer &amp; Ageing</title>
-<style>body{margin:0;font-family:system-ui,sans-serif;background:#07182b;color:#e8f2f2}main{max-width:760px;margin:auto;padding:48px 20px}h1{color:#f2c14e}a{color:#37c8b4}.card{background:#0d2742;border-radius:16px;padding:20px;margin:16px 0}</style></head>
-<body><main>
-<h1>Pattern Observatory</h1>
-<p><strong>Cancer is instruction, ageing is platform, life is pattern against entropy.</strong></p>
-<p>Engineers, biologists, doctors and serious learners building observability for rogue cells: identify, deliver audit signal, remove only rogue cells, verify none remain.</p>
-<div class="card"><h2>Lessons</h2><p>Short animated lessons in waves, each ending in a cancer/ageing research question. See <a href="../lessons/README.md">lessons</a>.</p></div>
-<div class="card"><h2>Simulations</h2><p>Synthetic cases to solve. Start with <a href="../simulations/case-01-missing-page-signal.md">Case 1</a>.</p></div>
-<div class="card"><h2>Safety</h2><p>Educational only. No medical advice, no patient data, no miracle claims. Hypothesis must survive research-data audit.</p></div>
-</main></body></html>
+<meta name="description" content="Cancer is instruction. Ageing is platform. Learn biology, solve simulations, audit hypotheses — build observability for rogue cells.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="#home"><span class="mark" aria-hidden="true"></span>Pattern Observatory</a>
+  <button class="menu" aria-label="Open menu" aria-expanded="false">☰</button>
+  <nav>
+    <a href="#lessons">Lessons</a><a href="#simulations">Simulations</a><a href="#hypotheses">Hypotheses</a>
+    <a href="#evidence">Evidence</a><a href="#community">Community</a><a href="#about">About</a><a href="#safety">Safety</a>
+  </nav>
+</header>
+
+<main id="home">
+<section class="hero">
+  <div class="hero-copy">
+    <p class="eyebrow">Cancer &amp; Ageing · Open Research</p>
+    <h1>Cancer is <em>instruction</em>.<br>Ageing is <em>platform</em>.</h1>
+    <p class="lead">Life is pattern against entropy. We learn the cell city deeply, then ask one hard question: how do we identify every rogue cell, deliver an audit signal, remove only rogue cells — and verify none remain?</p>
+    <div class="cta">
+      <a class="btn gold" href="#lessons">Watch lessons</a>
+      <a class="btn ghost" href="#simulations">Solve Case 1</a>
+    </div>
+    <p class="rule">Hypothesis must survive research-data audit.</p>
+  </div>
+  <div class="city" aria-hidden="true">
+    <svg viewBox="0 0 520 420" role="img">
+      <defs>
+        <radialGradient id="cell" cx="40%" cy="35%"><stop offset="0" stop-color="#2ee6c8"/><stop offset="1" stop-color="#0b5f6e"/></radialGradient>
+        <radialGradient id="rogue" cx="40%" cy="35%"><stop offset="0" stop-color="#ffd97a"/><stop offset="1" stop-color="#b96a12"/></radialGradient>
+      </defs>
+      <g fill="#0d2c4d" stroke="#1d5f7a"><rect x="30" y="210" width="70" height="180" rx="8"/><rect x="120" y="150" width="84" height="240" rx="8"/><rect x="330" y="180" width="76" height="210" rx="8"/><rect x="425" y="240" width="64" height="150" rx="8"/></g>
+      <g fill="#f2c14e" opacity=".85"><rect x="48" y="235" width="12" height="12"/><rect x="72" y="270" width="12" height="12"/><rect x="145" y="185" width="13" height="13"/><rect x="172" y="225" width="13" height="13"/><rect x="145" y="290" width="13" height="13"/><rect x="355" y="215" width="12" height="12"/><rect x="380" y="265" width="12" height="12"/><rect x="445" y="275" width="11" height="11"/></g>
+      <circle cx="255" cy="150" r="86" fill="url(#cell)" opacity=".92"/><circle cx="255" cy="150" r="38" fill="#07304a"/><circle cx="255" cy="150" r="38" fill="none" stroke="#f2c14e" stroke-width="3" stroke-dasharray="7 6"/>
+      <circle cx="405" cy="105" r="42" fill="url(#rogue)"/><circle cx="405" cy="105" r="17" fill="#4a2403"/>
+      <circle cx="105" cy="95" r="30" fill="url(#cell)" opacity=".8"/><circle cx="105" cy="95" r="12" fill="#07304a"/>
+      <path d="M70 390 H490" stroke="#37c8b4" stroke-width="3" stroke-linecap="round" opacity=".6"/>
+      <path d="M255 64 V36 M225 78 L205 52 M285 78 L305 52" stroke="#f2c14e" stroke-width="3" stroke-linecap="round"/>
+    </svg>
+    <div class="chips"><span>Identify</span><span>Audit signal</span><span>Deliver</span><span>Remove rogue only</span><span>Verify</span></div>
+  </div>
+</section>
+
+<section class="band funnel">
+  <h2>How this works</h2>
+  <div class="steps">
+    <article><b>1 · Watch</b><p>Short animated lessons, human analogy first, scientific names after.</p></article>
+    <article><b>2 · Answer</b><p>Every lesson ends with one cancer or ageing research question.</p></article>
+    <article><b>3 · Solve</b><p>Synthetic simulation cases. Reasoning quality matters more than titles.</p></article>
+    <article><b>4 · Contribute</b><p>Quality solvers join the private contributor group and build with us.</p></article>
+  </div>
+</section>
+
+<section id="lessons">
+  <p class="eyebrow">Lessons · 5 waves × 5</p>
+  <h2>Learn the cell city</h2>
+  <h3>Wave 1 — Foundations</h3>
+  <div class="grid">
+    <article class="card"><span class="num">01</span><h4>Cancer Is Instruction, Ageing Is Platform</h4><p>If cancer is wrong instruction and ageing is maintenance debt, what should observability measure first?</p><p class="links"><a href="https://youtube.com/shorts/_Y50crXn564">YouTube</a><a href="https://www.instagram.com/reel/Dhc3JAPsZTy/">Instagram</a></p></article>
+    <article class="card"><span class="num">02</span><h4>How a DNA Page Becomes a Protein Worker</h4><p>Where is the safest audit point when a rogue cell makes too many growth workers?</p><p class="links"><a href="https://youtube.com/shorts/gyA0MvScGAI">YouTube</a><a href="https://www.instagram.com/reel/Dhc3PrXsk9N/">Instagram</a></p></article>
+    <article class="card"><span class="num">03</span><h4>How Cells Talk to Each Other</h4><p>If the receptor lock is stuck ON, block message, lock, or internal wiring?</p><p class="links"><a href="https://youtube.com/shorts/2q3j2M7fSB0">YouTube</a><a href="https://www.instagram.com/reel/Dhc3aBUMgW2/">Instagram</a></p></article>
+    <article class="card"><span class="num">04</span><h4>Cell Division and Death Control</h4><p>What signal separates a rogue family from healthy cells repairing the body?</p><p class="links"><a href="https://youtube.com/shorts/daNvNfpBfk4">YouTube</a><a href="https://www.instagram.com/reel/Dhc3z6UMX2Q/">Instagram</a></p></article>
+    <article class="card soon"><span class="num">05</span><h4>DNA Damage and Repair Proofreaders</h4><p>Damage is common, repair is constant. Coming soon.</p></article>
+  </div>
+  <h3>Wave 2 — Police, power, stamps, neighbourhood</h3>
+  <div class="grid">
+    <article class="card soon"><span class="num">06</span><h4>Immune Police and Strange Badges</h4><p>HLA tray, neoantigens, hiding rogue cells. Coming soon.</p></article>
+    <article class="card"><span class="num">07</span><h4>Mitochondria and ATP</h4><p>Can rogue energy pattern become a safe audit signal?</p><p class="links"><a href="https://youtube.com/shorts/cZANcV8W_x8">YouTube</a><a href="https://www.instagram.com/reel/Dhc7c7VPMRL/">Instagram</a></p></article>
+    <article class="card soon"><span class="num">08</span><h4>Stem-Cell Smart Stamps</h4><p>Bookmarks that open and close instruction pages. Coming soon.</p></article>
+    <article class="card soon"><span class="num">09</span><h4>Cancer Hallmarks</h4><p>The rogue playbook, capability by capability. Coming soon.</p></article>
+    <article class="card soon"><span class="num">10</span><h4>Tumour Neighbourhood</h4><p>Rogue cells remodel their city block. Coming soon.</p></article>
+  </div>
+  <p class="note">Waves 3–5 follow: observability &amp; packets · case genes · hypothesis lab.</p>
+</section>
+
+<section id="simulations" class="band">
+  <p class="eyebrow">Simulation Lab</p>
+  <h2>Case 1 — Which signal is rogue-only?</h2>
+  <p class="lead small">Synthetic data. Tumour vs matched good cells:</p>
+  <div class="grid">
+    <article class="card"><h4>Signal A</h4><p>Tumour 0 copies · good cells 2 · RNA absent</p></article>
+    <article class="card"><h4>Signal B</h4><p>Tumour 1 copy · good cells 1 · RNA half</p></article>
+    <article class="card"><h4>Signal C</h4><p>Tumour 0 copies in 40% of cells · good cells 2 · RNA low, present</p></article>
+    <article class="card"><h4>Signal D</h4><p>Spelling change in tumour <em>and</em> good cells · RNA present</p></article>
+  </div>
+  <p>Which is the clean missing-page signal? Which are traps — inherited, mixed, subclone? Design the audit question good cells answer safely and rogue cells cannot. What evidence would prove your signal unsafe?</p>
+  <a class="btn gold" href="https://github.com/pratikthakkar/Pattern-observatory-public/blob/main/simulations/case-01-missing-page-signal.md">Read full case &amp; submit</a>
+</section>
+
+<section id="hypotheses">
+  <p class="eyebrow">Hypothesis Lab</p>
+  <h2>Every claim gets audited</h2>
+  <div class="steps">
+    <article><b>Claim</b><p>One clear statement, human words first.</p></article>
+    <article><b>Source</b><p>Paper, dataset, or simulation — linked.</p></article>
+    <article><b>Uncertainty</b><p>What is missing, mixed, or unproven?</p></article>
+    <article><b>Falsify</b><p>What result would kill it? Verdict: keep, revise, or kill.</p></article>
+  </div>
+  <p><a href="https://github.com/pratikthakkar/Pattern-observatory-public/blob/main/hypotheses/audit-template.md">Use the audit template →</a></p>
+</section>
+
+<section id="evidence" class="band">
+  <p class="eyebrow">Evidence</p>
+  <h2>Claim cards, not hype</h2>
+  <p class="lead small">Papers and public datasets audited category by category: what is shown, what is only suggested, what would prove it. No patient data is republished here; synthetic cases only until consent, licence and governance are in place.</p>
+</section>
+
+<section id="community">
+  <p class="eyebrow">Community</p>
+  <h2>Public lobby → contributors</h2>
+  <div class="grid">
+    <article class="card"><h4>Public lobby</h4><p>Anyone can join: lessons, questions, simulations. Strict rules, async-first.</p><p class="soon-tag">Telegram lobby link coming soon</p></article>
+    <article class="card"><h4>Contributor group</h4><p>Invite-only. Quality research answers and Case 1 solvers are invited in.</p></article>
+    <article class="card"><h4>GitHub</h4><p>All research is public: lessons, simulations, hypotheses, evidence.</p><p class="links"><a href="https://github.com/pratikthakkar/Pattern-observatory-public">Open repository</a></p></article>
+  </div>
+</section>
+
+<section id="about" class="band">
+  <p class="eyebrow">About</p>
+  <h2>Why this exists</h2>
+  <p class="lead small">Started by Pratik Thakkar, operated with Muse. Engineers, biologists, doctors and serious learners, learning deeply before picking a hypothesis — philosophy gives the compass, science gives the map, engineering builds the road.</p>
+</section>
+
+<section id="safety">
+  <p class="eyebrow">Safety</p>
+  <h2>Hard boundaries</h2>
+  <ul class="safety">
+    <li>Educational only — no diagnosis or treatment advice.</li>
+    <li>No patient data without consent and governance.</li>
+    <li>No miracle claims. Uncertainty is stated, always.</li>
+    <li>Doctors make every medical decision. Always.</li>
+  </ul>
+</section>
+</main>
+<footer>
+  <p><strong>Pattern Observatory — Cancer &amp; Ageing</strong></p>
+  <p>Cancer is instruction · Ageing is platform · Hypothesis must survive research-data audit</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
