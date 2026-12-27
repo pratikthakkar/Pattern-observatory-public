@@ -2,13 +2,13 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Pattern Observatory Audit Lab — hypotheses must survive data audit</title>
 <meta name="description" content="Free research audit lab: real aggregate cancer data, hypothesis scoring, benchmark cases, observability simulator and audit ledger. Research only, no medical advice.">
-<link rel="stylesheet" href="style.css"></head>
-<body>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="core.css"><link rel="stylesheet" href="features-a.css"><link rel="stylesheet" href="features-b.css"><link rel="stylesheet" href="ux.css"><link rel="stylesheet" href="moat.css"></head>
+<body><a class="skip" href="#evidence">Skip to content</a>
 <header class="nav"><a class="brand" href="#top"><span class="mark"></span>Pattern Observatory <b>Audit Lab</b></a>
-<nav><a href="#evidence">Evidence</a><a href="#audit">Audit</a><a href="#benchmark">Benchmark</a><a href="#simulator">Simulator</a><a href="#ledger">Ledger</a><a href="#platform">Platform</a></nav></header>
+<nav><a href="#evidence">Atlas</a><a href="#paper">Paper Audit</a><a href="#audit">Hypothesis</a><a href="#benchmark">Arena</a><a href="#simulator">Simulator</a><a href="#experiment">Experiment</a><a href="#ledger">Ledger</a><a href="#ageing">Ageing</a><a href="#expert">Expert</a><a href="#course">Course</a><a href="#api">API</a><a href="#diagnostics">Diagnostics</a><a href="#platform">Platform</a></nav></header>
 <main id="top">
 <section class="hero">
-<div><p class="eyebrow">Free · research only · actual data first</p>
+<div><p class="eyebrow">Audit Lab v1 · free · research only · actual data first</p>
 <h1>Hypotheses must survive <em>data audit.</em></h1>
 <p class="lead">A working lab for rogue-cell observability: real aggregate TCGA data, a transparent audit rubric, benchmark traps, a blood-observability simulator, and a ledger where verdicts and corrections accumulate.</p>
 <div class="cta"><a class="btn gold" href="#audit">Audit a hypothesis</a><a class="btn ghost" href="#evidence">See the real data</a></div>
@@ -17,7 +17,7 @@
 </section>
 
 <section id="evidence">
-<img class="banner" src="images/audit-book.jpg" alt="Illustrative golden DNA instruction book inspected by small teal robots" loading="lazy"><p class="eyebrow">1 · Cancer Data Atlas — live in v0</p><h2>Actual-data evidence registry</h2>
+<img class="banner" src="images/audit-book.jpg" alt="Illustrative golden DNA instruction book inspected by small teal robots" loading="lazy"><p class="eyebrow">1 · Cancer Data Atlas — live in v1</p><h2>Actual-data evidence registry</h2>
 <p class="muted" id="evidenceMeta">Loading snapshot…</p>
 <div class="stats" id="evidenceStats"></div>
 <div class="panel"><div class="row wrap"><h3>Alteration frequency by gene</h3>
@@ -26,10 +26,10 @@
 <p class="note">Pan-cancer pooling mixes 32 cancer types — orientation only, never a per-patient or per-cancer claim. Denominators differ by assay and are shown in the table.</p></div>
 <div class="panel tablewrap"><table id="geneTable"><thead><tr><th>Gene</th><th>Mutated samples</th><th>Mutation %</th><th>Deep-del samples</th><th>Deep-del %</th><th>Amp %</th><th>Audit reading</th></tr></thead><tbody></tbody></table></div>
 <div class="panel"><div class="row wrap"><h3>Per-cancer explorer</h3><label>Gene <select id="explorerGene"></select></label></div>
-<p class="note">Top cancer types by deep-deletion share for the selected gene (aggregate counts only).</p><div id="explorer"></div></div>
+<p class="note">Top cancer types by deep-deletion share for the selected gene (aggregate counts only).</p><div id="explorer"></div></div><div class="panel" id="atlasTools"></div>
 </section>
 
-<section id="audit" class="band"><p class="eyebrow">2 · Experiment Designer seed — live in v0</p><h2>Hypothesis audit workflow</h2>
+<section id="audit" class="band"><p class="eyebrow">2 · Experiment Designer live in v1</p><h2>Hypothesis audit workflow</h2>
 <p class="muted">Score is audit <b>readiness</b>, not truth. A high score means the hypothesis is specific, contrasted against normal cells, reachable, stable, safe to test, and falsifiable.</p>
 <form id="auditForm" class="panel grid2">
 <label class="wide">Hypothesis<textarea id="fHypothesis" rows="3" placeholder="e.g. Rogue cells that deeply delete MTAP can be selectively exposed by closing their last salvage bridge, while good cells with MTAP survive."></textarea></label>
@@ -45,10 +45,11 @@
 <div id="auditResult" class="panel" hidden></div>
 </section>
 
+<section id="paper" class="band"><p class="eyebrow">Paper Audit Engine — live in v1</p><h2>Audit a paper claim</h2><div id="mod-paper"></div></section>
 <section id="benchmark">
-<img class="banner" src="images/cell-signals.jpg" alt="Illustrative cell-city artwork from Pattern Observatory lessons" loading="lazy"><p class="eyebrow">3 · Simulation Arena — live in v0</p><h2>Benchmark cases: signal or trap?</h2>
+<img class="banner" src="images/cell-signals.jpg" alt="Illustrative cell-city artwork from Pattern Observatory lessons" loading="lazy"><p class="eyebrow">3 · Simulation Arena — live in v1</p><h2>Benchmark cases: signal or trap?</h2>
 <p class="muted">Mix of <span class="tag real">actual aggregate data</span> and <span class="tag syn">synthetic traps</span>. Decide first, then reveal. <b id="benchScore"></b></p>
-<div id="cases" class="grid"></div></section>
+<div id="cases" class="grid"></div><div id="arenaExtra"></div></section>
 
 <section id="simulator" class="band">
 <img class="banner" src="images/blood-river.jpg" alt="Illustrative blood-river artwork with a teal audit vessel" loading="lazy"><p class="eyebrow">4 · Observability simulator — synthetic model</p><h2>Can blood see the rogue family?</h2>
@@ -61,18 +62,34 @@ Expected false molecules = N × false-positive rate; P(false alarm) = P(Poisson(
 Residual rogue cells (optimistic bound) = initial × (1 − delivery coverage × (1 − hidden fraction))</pre></details>
 </section>
 
+<section id="experiment" class="band"><p class="eyebrow">Experiment Designer — live in v1</p><h2>Design the smallest killing test</h2><div id="mod-experiment"></div></section>
 <section id="ledger">
-<img class="banner" src="images/lesson-city.jpg" alt="Illustrative cell-city artwork from Pattern Observatory lessons" loading="lazy"><p class="eyebrow">5 · Lab Notebook OS seed — live in v0</p><h2>Audit ledger: the moat record</h2>
-<p class="muted">Hypotheses, verdicts and corrections accumulate here. Stored only in your browser in v0; export/import JSON to keep or share the record. Seed entries are our public research questions — no patient data.</p>
+<img class="banner" src="images/lesson-city.jpg" alt="Illustrative cell-city artwork from Pattern Observatory lessons" loading="lazy"><p class="eyebrow">5 · Lab Notebook OS live in v1</p><h2>Audit ledger: the moat record</h2>
+<p class="muted">Hypotheses, verdicts and corrections accumulate here. Stored only in your browser; export/import JSON to keep or share the record. Seed entries are our public research questions — no patient data.</p>
 <div class="row wrap"><button class="btn gold" id="exportLedger">Export ledger JSON</button>
 <label class="btn ghost filebtn">Import ledger JSON<input type="file" id="importLedger" accept="application/json" hidden></label>
 <span id="ledgerMsg" class="note"></span></div>
-<div id="ledgerList" class="grid"></div></section>
+<div id="ledgerCrud"></div><div id="ledgerList" class="grid"></div></section>
 
+<section id="ageing" class="band"><p class="eyebrow">Ageing Platform Monitor — live in v1, synthetic teaching model</p><h2>Ageing is platform decline</h2><div id="mod-ageing"></div></section>
+<section id="expert"><p class="eyebrow">Expert Review Marketplace — gated</p><h2>Request expert review</h2><p class="muted">Builder and workflow live locally. <b>Invites, matching to real people and payments are gated</b> until governance and approval.</p><div id="mod-expert"></div></section>
+<section id="course" class="band"><p class="eyebrow">Course + Certification — live in v1</p><h2>Cancer Biology for Engineers</h2><div id="mod-course"></div></section>
+<section id="api"><p class="eyebrow">API — live static in v1</p><h2>Open data API</h2><div class="panel"><p>Static JSON endpoints (same aggregate provenance):</p><ul>
+<li><a href="api/evidence.json">api/evidence.json</a></li><li><a href="api/benchmark.json">api/benchmark.json</a></li><li><a href="api/modules.json">api/modules.json</a></li><li><a href="api/openapi.json">api/openapi.json</a> (OpenAPI spec)</li><li><a href="api/README.md">API docs</a></li></ul>
+<p class="note">Backend scaffold (FastAPI/Postgres/Docker) built locally in repo <code>backend/</code>, not deployed. VPS deployment needs separate approval.</p></div></section>
+<section id="diagnostics" class="band"><p class="eyebrow">Diagnostics Research Copilot — research only, gated</p><h2>Assay validation, not diagnosis</h2><div id="mod-diagnostics"></div></section>
+<section id="parity" class="band"><p class="eyebrow">Literature, library, watchlists — parity + moat</p><h2>Everything others do, plus audit</h2><div id="mod-parity"></div></section>
+<section id="moat"><p class="eyebrow">Moat record — live in v1</p><h2>Predictions, fingerprints, reputation</h2><div id="mod-moat"></div></section>
+<section id="pricing"><p class="eyebrow">Pricing hypothesis — display only, no payments</p><h2>Free public. Paid judgement later.</h2>
+<div class="grid"><article class="card"><span class="tag live">FREE</span><h3>Public</h3><p class="kpi">$0</p><p>Lessons, public audits, 25 traps, aggregate atlas, simulator, community lobby.</p></article>
+<article class="card"><span class="tag next">HYPOTHESIS</span><h3>Contributor Pro</h3><p class="kpi">$10–15<span class="note">/mo annual</span></p><p>Private audits, saved ledger, alerts, exports, advanced traps. India pricing test lower.</p></article>
+<article class="card"><span class="tag next">HYPOTHESIS</span><h3>Team</h3><p class="kpi">$39–49<span class="note">/user/mo annual</span></p><p>Private team ledger, re-audit scheduling, API/MCP, reproducibility packs.</p></article></div>
+<p class="note">Never charge for raw public data, power maths alone, miracle hope, or patient advice. Payments gated until approval + legal/tax check.</p></section>
+<section id="monetisation" class="band"><p class="eyebrow">Monetisation-ready — payments gated</p><h2>Request builders</h2><div id="mod-monetisation"></div></section>
 <section id="platform" class="band">
 <img class="banner" src="images/energy-wall.jpg" alt="Illustrative teal wall rebuilt with glowing gold blocks by a small robot" loading="lazy"><p class="eyebrow">6 · Platform map</p><h2>One platform, honest stages</h2>
 <p class="muted">Free lab first. Paid team workspace and reports later — only after the free audit record earns trust. Nothing below is faked: status, data needed, monetisation and safety gate are stated per module.</p>
-<div id="modules" class="grid"></div></section>
+<label>Search modules <input id="moduleSearch" placeholder="paper, ageing, api…"></label><div id="modules" class="grid"></div></section>
 
 <section><h2>Safety &amp; limits</h2><ul class="safety">
 <li>Research and education only. No diagnosis, treatment, or patient-specific advice.</li>
@@ -82,5 +99,5 @@ Residual rogue cells (optimistic bound) = initial × (1 − delivery coverage ×
 <li>Diagnostics or expert-marketplace features stay <b>Later</b> until partners, governance and validation exist.</li></ul></section>
 </main>
 <footer><strong>Pattern Observatory — Cancer &amp; Ageing</strong><br>Cancer is instruction, ageing is platform, life is pattern against entropy.<br><span id="footMeta"></span></footer>
-<script src="data/evidence-data.js"></script><script src="app.js"></script>
+<script src="config.js"></script><script src="data/evidence-data.js"></script><script src="app.js"></script><script src="core.js"></script><script src="features-a.js"></script><script src="features-b.js"></script><script src="ux.js"></script><script src="moat.js"></script><script src="parity.js"></script><script src="monetisation.js"></script>
 </body></html>

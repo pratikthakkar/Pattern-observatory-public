@@ -1,29 +1,29 @@
-# Pattern Observatory Audit Lab — MVP v0
+# Pattern Observatory Audit Lab — v1 (local, not pushed/deployed)
 
-Free, static, no backend/login. Built locally 2026-12-27. **Not deployed or pushed yet.**
+All 10 modules functional locally, static-first with optional backend. Navy/teal/gold, mobile bottom nav, dashboard journeys.
 
-Open `index.html` via any static server (e.g. `python3 -m http.server` from `website/`, then `/lab/`). Plain HTML/CSS/JS, Cloudflare Pages-ready.
+## UX flow map
+Dashboard (choose journey) → Learn / Audit hypothesis / Audit paper / Data / Simulate / Design / Notebook / Ageing / Expert-API
+Every module: entry → task → result → save/export → next step. Breadcrumbs, next-step links, autosave drafts (local), delete confirm, toast, search, empty/error/success states, aria-live, focus-visible, 44px targets, reduced motion.
 
-## What is real
-- **Cancer Data Atlas (live):** aggregate alteration frequencies fetched from the cBioPortal public API, TCGA PanCancer Atlas 2018 per-cancer studies. Snapshot: `data/evidence-snapshot.json` (+ `.csv`, `evidence-data.js` embed), reproducible via `data/fetch_snapshot.py`. Aggregate counts only — sample-level records were counted in memory and discarded, never stored. No patient-level data, no Caris data.
-- **Audit workflow (live):** transparent readiness rubric (completeness 30 + evidence rubric scaled to 70), evidence-registry gene check, downloadable/copyable audit card, save to ledger.
-- **Benchmark (live):** 10 cases — 5 synthetic traps (A–D, J) + 5 actual-aggregate-data cases (E–I), reveal + self-mark.
-- **Simulator (live, synthetic):** Poisson blood-detection model with formulas shown. Teaching model, not clinical.
-- **Audit ledger (live, browser-local):** seed research questions + user audits in localStorage, export/import JSON. This is the moat record seed.
-- **Platform map:** 10 modules with honest status (Live in v0 / Next / Later), data needed, monetisation path, safety gate. Paper Audit Engine, Experiment Designer, Ageing Platform Monitor, Course+Certification = Next. API, Expert Review Marketplace, Diagnostics Research Copilot = Later (governance/validation gates). No fake functionality, no payments implemented.
+## Modules
+1 Paper Audit Engine — DOI/URL required, transparent rules, red flags, score≠truth, card export, ledger save.
+2 Cancer Data Atlas — real cBioPortal/TCGA aggregate (32 studies, 10,967 samples), search/filter/compare, CSV/JSON download, provenance.
+3 Simulation Arena — 25 traps (10 round1 + 15 round2), local scoring; blood observability simulator (synthetic, formulas).
+4 Experiment Designer — controls, power/n calc, go/no-go, protocol export.
+5 Lab Notebook OS / Ledger — CRUD, tags/status/filter, corrections history, import/export, module saves merged.
+6 Ageing Platform Monitor — synthetic teaching index labelled, honest empty real-data slots, explainers.
+7 Expert Review Marketplace — gated: builder/template/matching preview/workflow local; invites/payments need approval. No fake experts.
+8 Course+Certification — 25 lessons Wave1-5, quizzes 15, progress local, non-accredited certificate.
+9 API — static api/*.json + OpenAPI + docs; backend/ FastAPI/SQLAlchemy/Postgres-ready, CRUD incl monetisation-requests, auth-ready API key, CORS/security headers/rate limit, Docker Compose, tests.
+10 Diagnostics Research Copilot — research only PPV/NPV, validation/governance gates. No diagnosis/treatment/patient data.
+Plus: hypothesis audit, literature parity (OpenAlex CC0/Crossref/PubMed/EuropePMC links, DOI/BibTeX import, stance tags, collections, watchlist, inventory-lite, gene cards, protocol templates), moat layer (prediction registry, SHA-256 fingerprint local, reputation, leaderboard, provenance badges, dataset versioning, shareable cards), pricing hypothesis Free/$10-15 Pro/$39-49 Team display only, monetisation request builders (payments NOT live), sponsor firewall.
 
-## Imagery
-Navy/teal/gold cell-city artwork derived (cropped/optimised) from existing Pattern Observatory lesson frames in `website/images/`. Illustrative only, labelled "not data", alt text on all images, lazy-loaded banners.
+## Config
+`config.js`: window.PO_API_BASE="" = static. Set to backend URL only after deployment approval; frontend falls back locally.
 
-## Data definitions & limits
-- Mutation % = samples with ≥1 non-silent mutation / sequenced samples, pooled across 32 studies.
-- Deep deletion % = GISTIC discrete CNA −2 / CNA-profiled samples. Amplification % = CNA +2.
-- Pan-cancer pooling mixes cancer types: orientation only. Frequency proves neither selectivity, safety, delivery nor benefit.
-- Licence: TCGA via cBioPortal is public research data; check cBioPortal/TCGA data-use terms before redistribution beyond aggregate counts.
-- Research/education only. No diagnosis, treatment or patient-specific advice.
+## Licences
+See ../../THIRD-PARTY-LICENCES.md — permissive MIT/Apache/BSD/Postgres, CC0/CC-BY data, COSMIC/OncoKB/DepMap link-only, eLabFTW AGPL not embedded.
 
-## Monetisation path (not implemented)
-Free lab → trust/audit record → paid team workspace (Lab Notebook OS), audit reports, course cohorts → API → expert marketplace / diagnostics copilot only with partners, governance and validation.
-
-## Next approval needed
-One batched approval: push to public repo + deploy to Cloudflare Pages (add `lab/` to site zip, link from homepage) — or keep local.
+## Gates needing Pratik approval
+Push to GitHub · deploy Cloudflare · backend on VPS (isolated Docker/Postgres/subdomain/backups) · payments · expert invites/contact · domain · real ageing dataset connection · public leaderboard/accounts.
