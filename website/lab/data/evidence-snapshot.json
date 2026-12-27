@@ -1,0 +1,3034 @@
+{
+ "snapshot": "Pattern Observatory Audit Lab \u2014 aggregate public data snapshot v0",
+ "retrievedAt": "2026-12-27T15:12:39.395872+00:00",
+ "source": {
+  "name": "cBioPortal public API \u2014 TCGA PanCancer Atlas 2018 per-cancer studies",
+  "apiBase": "https://www.cbioportal.org/api",
+  "studiesUrl": "https://www.cbioportal.org/api/studies?keyword=PanCancer",
+  "portalUrl": "https://www.cbioportal.org/",
+  "licenceNote": "TCGA data via cBioPortal are public research data; check cBioPortal/TCGA data-use terms before redistribution. This snapshot stores aggregate counts only, no sample-level records.",
+  "definitions": {
+   "mutationFrequencyPct": "samples with >=1 non-silent mutation in gene / sequenced samples summed across studies",
+   "deepDeletionPct": "samples with GISTIC discrete CNA value -2 (deep/homozygous deletion) / CNA-profiled samples",
+   "amplificationPct": "samples with GISTIC discrete CNA value +2 (amplification) / CNA-profiled samples",
+   "caveat": "Pan-cancer pooling mixes cancer types with very different biology; frequencies are orientation, not a clinical or per-cancer claim. Denominators differ by assay."
+  }
+ },
+ "studyCount": 32,
+ "totalSamples": 10967,
+ "sequencedSamples": 10443,
+ "cnaSamples": 10712,
+ "failures": [],
+ "genes": [
+  {
+   "symbol": "MTAP",
+   "entrezGeneId": 4507,
+   "mutatedSamplesNonSilent": 44,
+   "mutatedSamplesAll": 44,
+   "sequencedSamples": 10443,
+   "mutationFrequencyPct": 0.42,
+   "cnaProfiledSamples": 10712,
+   "deepDeletionSamples": 978,
+   "deletionSamples": 3024,
+   "neutralSamples": 5688,
+   "gainSamples": 987,
+   "amplificationSamples": 35,
+   "deepDeletionPct": 9.13,
+   "amplificationPct": 0.33
+  },
+  {
+   "symbol": "CDKN2A",
+   "entrezGeneId": 1029,
+   "mutatedSamplesNonSilent": 399,
+   "mutatedSamplesAll": 399,
+   "sequencedSamples": 10443,
+   "mutationFrequencyPct": 3.82,
+   "cnaProfiledSamples": 10712,
+   "deepDeletionSamples": 1396,
+   "deletionSamples": 2776,
+   "neutralSamples": 5564,
+   "gainSamples": 943,
+   "amplificationSamples": 33,
+   "deepDeletionPct": 13.03,
+   "amplificationPct": 0.31
+  },
+  {
+   "symbol": "CDKN2B",
+   "entrezGeneId": 1030,
+   "mutatedSamplesNonSilent": 17,
+   "mutatedSamplesAll": 17,
+   "sequencedSamples": 10443,
+   "mutationFrequencyPct": 0.16,
+   "cnaProfiledSamples": 10712,
+   "deepDeletionSamples": 1345,
+   "deletionSamples": 2803,
+   "neutralSamples": 5582,
+   "gainSamples": 948,
+   "amplificationSamples": 34,
+   "deepDeletionPct": 12.56,
+   "amplificationPct": 0.32
+  },
+  {
+   "symbol": "BAP1",
+   "entrezGeneId": 8314,
+   "mutatedSamplesNonSilent": 241,
+   "mutatedSamplesAll": 241,
+   "sequencedSamples": 10443,
+   "mutationFrequencyPct": 2.31,
+   "cnaProfiledSamples": 10712,
+   "deepDeletionSamples": 77,
+   "deletionSamples": 3314,
+   "neutralSamples": 6378,
+   "gainSamples": 918,
+   "amplificationSamples": 25,
+   "deepDeletionPct": 0.72,
+   "amplificationPct": 0.23
+  },
+  {
+   "symbol": "RASA1",
+   "entrezGeneId": 5921,
+   "mutatedSamplesNonSilent": 253,
+   "mutatedSamplesAll": 253,
+   "sequencedSamples": 10443,
+   "mutationFrequencyPct": 2.42,
+   "cnaProfiledSamples": 10712,
+   "deepDeletionSamples": 77,
+   "deletionSamples": 2842,
+   "neutralSamples": 6682,
+   "gainSamples": 1105,
+   "amplificationSamples": 6,
+   "deepDeletionPct": 0.72,
+   "amplificationPct": 0.06
+  },
+  {
+   "symbol": "LATS1",
+   "entrezGeneId": 9113,
+   "mutatedSamplesNonSilent": 208,
+   "mutatedSamplesAll": 208,
+   "sequencedSamples": 10443,
+   "mutationFrequencyPct": 1.99,
+   "cnaProfiledSamples": 10712,
+   "deepDeletionSamples": 57,
+   "deletionSamples": 2861,
+   "neutralSamples": 6773,
+   "gainSamples": 986,
+   "amplificationSamples": 35,
+   "deepDeletionPct": 0.53,
+   "amplificationPct": 0.33
+  },
+  {
+   "symbol": "LATS2",
+   "entrezGeneId": 26524,
+   "mutatedSamplesNonSilent": 170,
+   "mutatedSamplesAll": 170,
+   "sequencedSamples": 10443,
+   "mutationFrequencyPct": 1.63,
+   "cnaProfiledSamples": 10712,
+   "deepDeletionSamples": 55,
+   "deletionSamples": 3156,
+   "neutralSamples": 6147,
+   "gainSamples": 1292,
+   "amplificationSamples": 62,
+   "deepDeletionPct": 0.51,
+   "amplificationPct": 0.58
+  },
+  {
+   "symbol": "TP53",
+   "entrezGeneId": 7157,
+   "mutatedSamplesNonSilent": 3839,
+   "mutatedSamplesAll": 3839,
+   "sequencedSamples": 10443,
+   "mutationFrequencyPct": 36.76,
+   "cnaProfiledSamples": 10712,
+   "deepDeletionSamples": 125,
+   "deletionSamples": 3959,
+   "neutralSamples": 5805,
+   "gainSamples": 807,
+   "amplificationSamples": 16,
+   "deepDeletionPct": 1.17,
+   "amplificationPct": 0.15
+  },
+  {
+   "symbol": "KRAS",
+   "entrezGeneId": 3845,
+   "mutatedSamplesNonSilent": 763,
+   "mutatedSamplesAll": 763,
+   "sequencedSamples": 10443,
+   "mutationFrequencyPct": 7.31,
+   "cnaProfiledSamples": 10712,
+   "deepDeletionSamples": 10,
+   "deletionSamples": 979,
+   "neutralSamples": 7063,
+   "gainSamples": 2395,
+   "amplificationSamples": 265,
+   "deepDeletionPct": 0.09,
+   "amplificationPct": 2.47
+  },
+  {
+   "symbol": "EGFR",
+   "entrezGeneId": 1956,
+   "mutatedSamplesNonSilent": 396,
+   "mutatedSamplesAll": 396,
+   "sequencedSamples": 10443,
+   "mutationFrequencyPct": 3.79,
+   "cnaProfiledSamples": 10712,
+   "deepDeletionSamples": 13,
+   "deletionSamples": 499,
+   "neutralSamples": 6101,
+   "gainSamples": 3575,
+   "amplificationSamples": 524,
+   "deepDeletionPct": 0.12,
+   "amplificationPct": 4.89
+  }
+ ],
+ "perStudy": [
+  {
+   "studyId": "acc_tcga_pan_can_atlas_2018",
+   "name": "Adrenocortical Carcinoma (TCGA, PanCancer Atlas)",
+   "allSamples": 92,
+   "sequencedSamples": 91,
+   "cnaSamples": 89,
+   "genes": {
+    "MTAP": {
+     "mutatedSamples": 1,
+     "cnaProfiled": 89,
+     "deepDeletion": 3,
+     "deletion": 23,
+     "gain": 18,
+     "amplification": 0
+    },
+    "CDKN2A": {
+     "mutatedSamples": 1,
+     "cnaProfiled": 89,
+     "deepDeletion": 6,
+     "deletion": 21,
+     "gain": 17,
+     "amplification": 1
+    },
+    "CDKN2B": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 89,
+     "deepDeletion": 4,
+     "deletion": 22,
+     "gain": 17,
+     "amplification": 1
+    },
+    "BAP1": {
+     "mutatedSamples": 1,
+     "cnaProfiled": 89,
+     "deepDeletion": 0,
+     "deletion": 19,
+     "gain": 14,
+     "amplification": 0
+    },
+    "RASA1": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 89,
+     "deepDeletion": 0,
+     "deletion": 4,
+     "gain": 56,
+     "amplification": 2
+    },
+    "LATS1": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 89,
+     "deepDeletion": 0,
+     "deletion": 18,
+     "gain": 16,
+     "amplification": 1
+    },
+    "LATS2": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 89,
+     "deepDeletion": 1,
+     "deletion": 39,
+     "gain": 6,
+     "amplification": 1
+    },
+    "TP53": {
+     "mutatedSamples": 18,
+     "cnaProfiled": 89,
+     "deepDeletion": 1,
+     "deletion": 33,
+     "gain": 7,
+     "amplification": 0
+    },
+    "KRAS": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 89,
+     "deepDeletion": 0,
+     "deletion": 2,
+     "gain": 63,
+     "amplification": 1
+    },
+    "EGFR": {
+     "mutatedSamples": 2,
+     "cnaProfiled": 89,
+     "deepDeletion": 0,
+     "deletion": 5,
+     "gain": 47,
+     "amplification": 1
+    }
+   }
+  },
+  {
+   "studyId": "blca_tcga_pan_can_atlas_2018",
+   "name": "Bladder Urothelial Carcinoma (TCGA, PanCancer Atlas)",
+   "allSamples": 411,
+   "sequencedSamples": 410,
+   "cnaSamples": 408,
+   "genes": {
+    "MTAP": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 408,
+     "deepDeletion": 106,
+     "deletion": 125,
+     "gain": 58,
+     "amplification": 1
+    },
+    "CDKN2A": {
+     "mutatedSamples": 27,
+     "cnaProfiled": 408,
+     "deepDeletion": 130,
+     "deletion": 111,
+     "gain": 57,
+     "amplification": 1
+    },
+    "CDKN2B": {
+     "mutatedSamples": 2,
+     "cnaProfiled": 408,
+     "deepDeletion": 128,
+     "deletion": 112,
+     "gain": 58,
+     "amplification": 1
+    },
+    "BAP1": {
+     "mutatedSamples": 15,
+     "cnaProfiled": 408,
+     "deepDeletion": 6,
+     "deletion": 114,
+     "gain": 97,
+     "amplification": 2
+    },
+    "RASA1": {
+     "mutatedSamples": 8,
+     "cnaProfiled": 408,
+     "deepDeletion": 2,
+     "deletion": 200,
+     "gain": 27,
+     "amplification": 0
+    },
+    "LATS1": {
+     "mutatedSamples": 16,
+     "cnaProfiled": 408,
+     "deepDeletion": 4,
+     "deletion": 180,
+     "gain": 34,
+     "amplification": 0
+    },
+    "LATS2": {
+     "mutatedSamples": 6,
+     "cnaProfiled": 408,
+     "deepDeletion": 1,
+     "deletion": 87,
+     "gain": 108,
+     "amplification": 2
+    },
+    "TP53": {
+     "mutatedSamples": 202,
+     "cnaProfiled": 408,
+     "deepDeletion": 7,
+     "deletion": 202,
+     "gain": 42,
+     "amplification": 0
+    },
+    "KRAS": {
+     "mutatedSamples": 15,
+     "cnaProfiled": 408,
+     "deepDeletion": 1,
+     "deletion": 52,
+     "gain": 115,
+     "amplification": 15
+    },
+    "EGFR": {
+     "mutatedSamples": 8,
+     "cnaProfiled": 408,
+     "deepDeletion": 0,
+     "deletion": 21,
+     "gain": 168,
+     "amplification": 19
+    }
+   }
+  },
+  {
+   "studyId": "brca_tcga_pan_can_atlas_2018",
+   "name": "Breast Invasive Carcinoma (TCGA, PanCancer Atlas)",
+   "allSamples": 1084,
+   "sequencedSamples": 1066,
+   "cnaSamples": 1070,
+   "genes": {
+    "MTAP": {
+     "mutatedSamples": 2,
+     "cnaProfiled": 1070,
+     "deepDeletion": 35,
+     "deletion": 318,
+     "gain": 140,
+     "amplification": 8
+    },
+    "CDKN2A": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 1070,
+     "deepDeletion": 46,
+     "deletion": 315,
+     "gain": 138,
+     "amplification": 7
+    },
+    "CDKN2B": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 1070,
+     "deepDeletion": 44,
+     "deletion": 318,
+     "gain": 137,
+     "amplification": 7
+    },
+    "BAP1": {
+     "mutatedSamples": 12,
+     "cnaProfiled": 1070,
+     "deepDeletion": 4,
+     "deletion": 339,
+     "gain": 85,
+     "amplification": 0
+    },
+    "RASA1": {
+     "mutatedSamples": 7,
+     "cnaProfiled": 1070,
+     "deepDeletion": 5,
+     "deletion": 280,
+     "gain": 190,
+     "amplification": 0
+    },
+    "LATS1": {
+     "mutatedSamples": 10,
+     "cnaProfiled": 1070,
+     "deepDeletion": 3,
+     "deletion": 340,
+     "gain": 146,
+     "amplification": 8
+    },
+    "LATS2": {
+     "mutatedSamples": 4,
+     "cnaProfiled": 1070,
+     "deepDeletion": 3,
+     "deletion": 430,
+     "gain": 113,
+     "amplification": 5
+    },
+    "TP53": {
+     "mutatedSamples": 347,
+     "cnaProfiled": 1070,
+     "deepDeletion": 9,
+     "deletion": 641,
+     "gain": 54,
+     "amplification": 0
+    },
+    "KRAS": {
+     "mutatedSamples": 6,
+     "cnaProfiled": 1070,
+     "deepDeletion": 2,
+     "deletion": 114,
+     "gain": 255,
+     "amplification": 15
+    },
+    "EGFR": {
+     "mutatedSamples": 15,
+     "cnaProfiled": 1070,
+     "deepDeletion": 1,
+     "deletion": 84,
+     "gain": 317,
+     "amplification": 17
+    }
+   }
+  },
+  {
+   "studyId": "cesc_tcga_pan_can_atlas_2018",
+   "name": "Cervical Squamous Cell Carcinoma (TCGA, PanCancer Atlas)",
+   "allSamples": 297,
+   "sequencedSamples": 291,
+   "cnaSamples": 293,
+   "genes": {
+    "MTAP": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 293,
+     "deepDeletion": 1,
+     "deletion": 58,
+     "gain": 54,
+     "amplification": 0
+    },
+    "CDKN2A": {
+     "mutatedSamples": 5,
+     "cnaProfiled": 293,
+     "deepDeletion": 1,
+     "deletion": 58,
+     "gain": 53,
+     "amplification": 0
+    },
+    "CDKN2B": {
+     "mutatedSamples": 1,
+     "cnaProfiled": 293,
+     "deepDeletion": 1,
+     "deletion": 58,
+     "gain": 53,
+     "amplification": 0
+    },
+    "BAP1": {
+     "mutatedSamples": 9,
+     "cnaProfiled": 293,
+     "deepDeletion": 5,
+     "deletion": 119,
+     "gain": 28,
+     "amplification": 0
+    },
+    "RASA1": {
+     "mutatedSamples": 7,
+     "cnaProfiled": 293,
+     "deepDeletion": 0,
+     "deletion": 75,
+     "gain": 23,
+     "amplification": 0
+    },
+    "LATS1": {
+     "mutatedSamples": 13,
+     "cnaProfiled": 293,
+     "deepDeletion": 2,
+     "deletion": 91,
+     "gain": 25,
+     "amplification": 0
+    },
+    "LATS2": {
+     "mutatedSamples": 3,
+     "cnaProfiled": 293,
+     "deepDeletion": 3,
+     "deletion": 96,
+     "gain": 25,
+     "amplification": 0
+    },
+    "TP53": {
+     "mutatedSamples": 23,
+     "cnaProfiled": 293,
+     "deepDeletion": 3,
+     "deletion": 104,
+     "gain": 14,
+     "amplification": 0
+    },
+    "KRAS": {
+     "mutatedSamples": 15,
+     "cnaProfiled": 293,
+     "deepDeletion": 0,
+     "deletion": 42,
+     "gain": 53,
+     "amplification": 2
+    },
+    "EGFR": {
+     "mutatedSamples": 7,
+     "cnaProfiled": 293,
+     "deepDeletion": 0,
+     "deletion": 21,
+     "gain": 45,
+     "amplification": 7
+    }
+   }
+  },
+  {
+   "studyId": "chol_tcga_pan_can_atlas_2018",
+   "name": "Cholangiocarcinoma (TCGA, PanCancer Atlas)",
+   "allSamples": 36,
+   "sequencedSamples": 36,
+   "cnaSamples": 36,
+   "genes": {
+    "MTAP": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 36,
+     "deepDeletion": 4,
+     "deletion": 17,
+     "gain": 1,
+     "amplification": 0
+    },
+    "CDKN2A": {
+     "mutatedSamples": 2,
+     "cnaProfiled": 36,
+     "deepDeletion": 6,
+     "deletion": 17,
+     "gain": 1,
+     "amplification": 0
+    },
+    "CDKN2B": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 36,
+     "deepDeletion": 5,
+     "deletion": 18,
+     "gain": 1,
+     "amplification": 0
+    },
+    "BAP1": {
+     "mutatedSamples": 7,
+     "cnaProfiled": 36,
+     "deepDeletion": 0,
+     "deletion": 29,
+     "gain": 1,
+     "amplification": 0
+    },
+    "RASA1": {
+     "mutatedSamples": 1,
+     "cnaProfiled": 36,
+     "deepDeletion": 0,
+     "deletion": 7,
+     "gain": 7,
+     "amplification": 0
+    },
+    "LATS1": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 36,
+     "deepDeletion": 0,
+     "deletion": 24,
+     "gain": 2,
+     "amplification": 0
+    },
+    "LATS2": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 36,
+     "deepDeletion": 0,
+     "deletion": 18,
+     "gain": 3,
+     "amplification": 0
+    },
+    "TP53": {
+     "mutatedSamples": 4,
+     "cnaProfiled": 36,
+     "deepDeletion": 0,
+     "deletion": 13,
+     "gain": 3,
+     "amplification": 0
+    },
+    "KRAS": {
+     "mutatedSamples": 2,
+     "cnaProfiled": 36,
+     "deepDeletion": 0,
+     "deletion": 1,
+     "gain": 11,
+     "amplification": 0
+    },
+    "EGFR": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 36,
+     "deepDeletion": 0,
+     "deletion": 3,
+     "gain": 6,
+     "amplification": 1
+    }
+   }
+  },
+  {
+   "studyId": "coadread_tcga_pan_can_atlas_2018",
+   "name": "Colorectal Adenocarcinoma (TCGA, PanCancer Atlas)",
+   "allSamples": 594,
+   "sequencedSamples": 534,
+   "cnaSamples": 592,
+   "genes": {
+    "MTAP": {
+     "mutatedSamples": 4,
+     "cnaProfiled": 592,
+     "deepDeletion": 6,
+     "deletion": 76,
+     "gain": 119,
+     "amplification": 2
+    },
+    "CDKN2A": {
+     "mutatedSamples": 3,
+     "cnaProfiled": 592,
+     "deepDeletion": 6,
+     "deletion": 77,
+     "gain": 120,
+     "amplification": 2
+    },
+    "CDKN2B": {
+     "mutatedSamples": 1,
+     "cnaProfiled": 592,
+     "deepDeletion": 6,
+     "deletion": 77,
+     "gain": 121,
+     "amplification": 2
+    },
+    "BAP1": {
+     "mutatedSamples": 7,
+     "cnaProfiled": 592,
+     "deepDeletion": 3,
+     "deletion": 90,
+     "gain": 57,
+     "amplification": 0
+    },
+    "RASA1": {
+     "mutatedSamples": 20,
+     "cnaProfiled": 592,
+     "deepDeletion": 5,
+     "deletion": 153,
+     "gain": 44,
+     "amplification": 0
+    },
+    "LATS1": {
+     "mutatedSamples": 20,
+     "cnaProfiled": 592,
+     "deepDeletion": 1,
+     "deletion": 76,
+     "gain": 100,
+     "amplification": 3
+    },
+    "LATS2": {
+     "mutatedSamples": 15,
+     "cnaProfiled": 592,
+     "deepDeletion": 1,
+     "deletion": 14,
+     "gain": 339,
+     "amplification": 28
+    },
+    "TP53": {
+     "mutatedSamples": 314,
+     "cnaProfiled": 592,
+     "deepDeletion": 8,
+     "deletion": 345,
+     "gain": 18,
+     "amplification": 0
+    },
+    "KRAS": {
+     "mutatedSamples": 218,
+     "cnaProfiled": 592,
+     "deepDeletion": 1,
+     "deletion": 67,
+     "gain": 128,
+     "amplification": 6
+    },
+    "EGFR": {
+     "mutatedSamples": 15,
+     "cnaProfiled": 592,
+     "deepDeletion": 0,
+     "deletion": 2,
+     "gain": 332,
+     "amplification": 4
+    }
+   }
+  },
+  {
+   "studyId": "dlbc_tcga_pan_can_atlas_2018",
+   "name": "Diffuse Large B-Cell Lymphoma (TCGA, PanCancer Atlas)",
+   "allSamples": 48,
+   "sequencedSamples": 41,
+   "cnaSamples": 48,
+   "genes": {
+    "MTAP": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 48,
+     "deepDeletion": 7,
+     "deletion": 6,
+     "gain": 3,
+     "amplification": 1
+    },
+    "CDKN2A": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 48,
+     "deepDeletion": 13,
+     "deletion": 5,
+     "gain": 3,
+     "amplification": 1
+    },
+    "CDKN2B": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 48,
+     "deepDeletion": 12,
+     "deletion": 6,
+     "gain": 3,
+     "amplification": 1
+    },
+    "BAP1": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 48,
+     "deepDeletion": 2,
+     "deletion": 4,
+     "gain": 10,
+     "amplification": 0
+    },
+    "RASA1": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 48,
+     "deepDeletion": 0,
+     "deletion": 1,
+     "gain": 5,
+     "amplification": 0
+    },
+    "LATS1": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 48,
+     "deepDeletion": 3,
+     "deletion": 8,
+     "gain": 2,
+     "amplification": 0
+    },
+    "LATS2": {
+     "mutatedSamples": 1,
+     "cnaProfiled": 48,
+     "deepDeletion": 0,
+     "deletion": 4,
+     "gain": 6,
+     "amplification": 0
+    },
+    "TP53": {
+     "mutatedSamples": 5,
+     "cnaProfiled": 48,
+     "deepDeletion": 1,
+     "deletion": 11,
+     "gain": 2,
+     "amplification": 0
+    },
+    "KRAS": {
+     "mutatedSamples": 2,
+     "cnaProfiled": 48,
+     "deepDeletion": 0,
+     "deletion": 3,
+     "gain": 7,
+     "amplification": 0
+    },
+    "EGFR": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 48,
+     "deepDeletion": 0,
+     "deletion": 2,
+     "gain": 14,
+     "amplification": 0
+    }
+   }
+  },
+  {
+   "studyId": "esca_tcga_pan_can_atlas_2018",
+   "name": "Esophageal Adenocarcinoma (TCGA, PanCancer Atlas)",
+   "allSamples": 182,
+   "sequencedSamples": 182,
+   "cnaSamples": 182,
+   "genes": {
+    "MTAP": {
+     "mutatedSamples": 1,
+     "cnaProfiled": 182,
+     "deepDeletion": 38,
+     "deletion": 86,
+     "gain": 15,
+     "amplification": 0
+    },
+    "CDKN2A": {
+     "mutatedSamples": 15,
+     "cnaProfiled": 182,
+     "deepDeletion": 71,
+     "deletion": 69,
+     "gain": 7,
+     "amplification": 0
+    },
+    "CDKN2B": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 182,
+     "deepDeletion": 63,
+     "deletion": 76,
+     "gain": 7,
+     "amplification": 0
+    },
+    "BAP1": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 182,
+     "deepDeletion": 4,
+     "deletion": 121,
+     "gain": 11,
+     "amplification": 1
+    },
+    "RASA1": {
+     "mutatedSamples": 6,
+     "cnaProfiled": 182,
+     "deepDeletion": 4,
+     "deletion": 110,
+     "gain": 5,
+     "amplification": 0
+    },
+    "LATS1": {
+     "mutatedSamples": 2,
+     "cnaProfiled": 182,
+     "deepDeletion": 0,
+     "deletion": 48,
+     "gain": 36,
+     "amplification": 1
+    },
+    "LATS2": {
+     "mutatedSamples": 4,
+     "cnaProfiled": 182,
+     "deepDeletion": 1,
+     "deletion": 75,
+     "gain": 36,
+     "amplification": 4
+    },
+    "TP53": {
+     "mutatedSamples": 158,
+     "cnaProfiled": 182,
+     "deepDeletion": 2,
+     "deletion": 83,
+     "gain": 22,
+     "amplification": 1
+    },
+    "KRAS": {
+     "mutatedSamples": 2,
+     "cnaProfiled": 182,
+     "deepDeletion": 1,
+     "deletion": 22,
+     "gain": 66,
+     "amplification": 13
+    },
+    "EGFR": {
+     "mutatedSamples": 5,
+     "cnaProfiled": 182,
+     "deepDeletion": 1,
+     "deletion": 6,
+     "gain": 102,
+     "amplification": 22
+    }
+   }
+  },
+  {
+   "studyId": "gbm_tcga_pan_can_atlas_2018",
+   "name": "Glioblastoma Multiforme (TCGA, PanCancer Atlas)",
+   "allSamples": 592,
+   "sequencedSamples": 397,
+   "cnaSamples": 575,
+   "genes": {
+    "MTAP": {
+     "mutatedSamples": 1,
+     "cnaProfiled": 575,
+     "deepDeletion": 244,
+     "deletion": 181,
+     "gain": 20,
+     "amplification": 0
+    },
+    "CDKN2A": {
+     "mutatedSamples": 4,
+     "cnaProfiled": 575,
+     "deepDeletion": 322,
+     "deletion": 114,
+     "gain": 20,
+     "amplification": 0
+    },
+    "CDKN2B": {
+     "mutatedSamples": 2,
+     "cnaProfiled": 575,
+     "deepDeletion": 317,
+     "deletion": 118,
+     "gain": 20,
+     "amplification": 0
+    },
+    "BAP1": {
+     "mutatedSamples": 2,
+     "cnaProfiled": 575,
+     "deepDeletion": 0,
+     "deletion": 55,
+     "gain": 59,
+     "amplification": 1
+    },
+    "RASA1": {
+     "mutatedSamples": 2,
+     "cnaProfiled": 575,
+     "deepDeletion": 1,
+     "deletion": 41,
+     "gain": 44,
+     "amplification": 0
+    },
+    "LATS1": {
+     "mutatedSamples": 2,
+     "cnaProfiled": 575,
+     "deepDeletion": 1,
+     "deletion": 156,
+     "gain": 23,
+     "amplification": 0
+    },
+    "LATS2": {
+     "mutatedSamples": 1,
+     "cnaProfiled": 575,
+     "deepDeletion": 1,
+     "deletion": 185,
+     "gain": 19,
+     "amplification": 0
+    },
+    "TP53": {
+     "mutatedSamples": 125,
+     "cnaProfiled": 575,
+     "deepDeletion": 5,
+     "deletion": 94,
+     "gain": 38,
+     "amplification": 0
+    },
+    "KRAS": {
+     "mutatedSamples": 2,
+     "cnaProfiled": 575,
+     "deepDeletion": 0,
+     "deletion": 52,
+     "gain": 57,
+     "amplification": 10
+    },
+    "EGFR": {
+     "mutatedSamples": 94,
+     "cnaProfiled": 575,
+     "deepDeletion": 0,
+     "deletion": 6,
+     "gain": 250,
+     "amplification": 255
+    }
+   }
+  },
+  {
+   "studyId": "hnsc_tcga_pan_can_atlas_2018",
+   "name": "Head and Neck Squamous Cell Carcinoma (TCGA, PanCancer Atlas)",
+   "allSamples": 523,
+   "sequencedSamples": 515,
+   "cnaSamples": 517,
+   "genes": {
+    "MTAP": {
+     "mutatedSamples": 2,
+     "cnaProfiled": 517,
+     "deepDeletion": 75,
+     "deletion": 182,
+     "gain": 83,
+     "amplification": 2
+    },
+    "CDKN2A": {
+     "mutatedSamples": 105,
+     "cnaProfiled": 517,
+     "deepDeletion": 159,
+     "deletion": 149,
+     "gain": 63,
+     "amplification": 0
+    },
+    "CDKN2B": {
+     "mutatedSamples": 1,
+     "cnaProfiled": 517,
+     "deepDeletion": 144,
+     "deletion": 154,
+     "gain": 65,
+     "amplification": 0
+    },
+    "BAP1": {
+     "mutatedSamples": 4,
+     "cnaProfiled": 517,
+     "deepDeletion": 2,
+     "deletion": 368,
+     "gain": 10,
+     "amplification": 0
+    },
+    "RASA1": {
+     "mutatedSamples": 19,
+     "cnaProfiled": 517,
+     "deepDeletion": 5,
+     "deletion": 216,
+     "gain": 24,
+     "amplification": 0
+    },
+    "LATS1": {
+     "mutatedSamples": 7,
+     "cnaProfiled": 517,
+     "deepDeletion": 3,
+     "deletion": 85,
+     "gain": 61,
+     "amplification": 0
+    },
+    "LATS2": {
+     "mutatedSamples": 5,
+     "cnaProfiled": 517,
+     "deepDeletion": 6,
+     "deletion": 224,
+     "gain": 39,
+     "amplification": 0
+    },
+    "TP53": {
+     "mutatedSamples": 357,
+     "cnaProfiled": 517,
+     "deepDeletion": 3,
+     "deletion": 125,
+     "gain": 60,
+     "amplification": 0
+    },
+    "KRAS": {
+     "mutatedSamples": 1,
+     "cnaProfiled": 517,
+     "deepDeletion": 1,
+     "deletion": 32,
+     "gain": 152,
+     "amplification": 6
+    },
+    "EGFR": {
+     "mutatedSamples": 13,
+     "cnaProfiled": 517,
+     "deepDeletion": 0,
+     "deletion": 20,
+     "gain": 164,
+     "amplification": 54
+    }
+   }
+  },
+  {
+   "studyId": "kich_tcga_pan_can_atlas_2018",
+   "name": "Kidney Chromophobe (TCGA, PanCancer Atlas)",
+   "allSamples": 65,
+   "sequencedSamples": 65,
+   "cnaSamples": 65,
+   "genes": {
+    "MTAP": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 65,
+     "deepDeletion": 1,
+     "deletion": 8,
+     "gain": 9,
+     "amplification": 0
+    },
+    "CDKN2A": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 65,
+     "deepDeletion": 1,
+     "deletion": 8,
+     "gain": 9,
+     "amplification": 0
+    },
+    "CDKN2B": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 65,
+     "deepDeletion": 1,
+     "deletion": 8,
+     "gain": 9,
+     "amplification": 0
+    },
+    "BAP1": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 65,
+     "deepDeletion": 0,
+     "deletion": 11,
+     "gain": 5,
+     "amplification": 0
+    },
+    "RASA1": {
+     "mutatedSamples": 1,
+     "cnaProfiled": 65,
+     "deepDeletion": 0,
+     "deletion": 9,
+     "gain": 10,
+     "amplification": 0
+    },
+    "LATS1": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 65,
+     "deepDeletion": 0,
+     "deletion": 50,
+     "gain": 1,
+     "amplification": 0
+    },
+    "LATS2": {
+     "mutatedSamples": 1,
+     "cnaProfiled": 65,
+     "deepDeletion": 0,
+     "deletion": 43,
+     "gain": 2,
+     "amplification": 0
+    },
+    "TP53": {
+     "mutatedSamples": 21,
+     "cnaProfiled": 65,
+     "deepDeletion": 0,
+     "deletion": 49,
+     "gain": 0,
+     "amplification": 0
+    },
+    "KRAS": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 65,
+     "deepDeletion": 0,
+     "deletion": 2,
+     "gain": 18,
+     "amplification": 0
+    },
+    "EGFR": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 65,
+     "deepDeletion": 0,
+     "deletion": 1,
+     "gain": 23,
+     "amplification": 0
+    }
+   }
+  },
+  {
+   "studyId": "kirc_tcga_pan_can_atlas_2018",
+   "name": "Kidney Renal Clear Cell Carcinoma (TCGA, PanCancer Atlas)",
+   "allSamples": 512,
+   "sequencedSamples": 402,
+   "cnaSamples": 509,
+   "genes": {
+    "MTAP": {
+     "mutatedSamples": 2,
+     "cnaProfiled": 509,
+     "deepDeletion": 6,
+     "deletion": 143,
+     "gain": 11,
+     "amplification": 0
+    },
+    "CDKN2A": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 509,
+     "deepDeletion": 15,
+     "deletion": 139,
+     "gain": 10,
+     "amplification": 0
+    },
+    "CDKN2B": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 509,
+     "deepDeletion": 15,
+     "deletion": 139,
+     "gain": 10,
+     "amplification": 0
+    },
+    "BAP1": {
+     "mutatedSamples": 38,
+     "cnaProfiled": 509,
+     "deepDeletion": 13,
+     "deletion": 434,
+     "gain": 6,
+     "amplification": 0
+    },
+    "RASA1": {
+     "mutatedSamples": 3,
+     "cnaProfiled": 509,
+     "deepDeletion": 0,
+     "deletion": 12,
+     "gain": 177,
+     "amplification": 0
+    },
+    "LATS1": {
+     "mutatedSamples": 2,
+     "cnaProfiled": 509,
+     "deepDeletion": 1,
+     "deletion": 143,
+     "gain": 8,
+     "amplification": 0
+    },
+    "LATS2": {
+     "mutatedSamples": 3,
+     "cnaProfiled": 509,
+     "deepDeletion": 1,
+     "deletion": 77,
+     "gain": 20,
+     "amplification": 0
+    },
+    "TP53": {
+     "mutatedSamples": 11,
+     "cnaProfiled": 509,
+     "deepDeletion": 0,
+     "deletion": 51,
+     "gain": 26,
+     "amplification": 0
+    },
+    "KRAS": {
+     "mutatedSamples": 2,
+     "cnaProfiled": 509,
+     "deepDeletion": 0,
+     "deletion": 4,
+     "gain": 120,
+     "amplification": 0
+    },
+    "EGFR": {
+     "mutatedSamples": 2,
+     "cnaProfiled": 509,
+     "deepDeletion": 0,
+     "deletion": 2,
+     "gain": 171,
+     "amplification": 0
+    }
+   }
+  },
+  {
+   "studyId": "kirp_tcga_pan_can_atlas_2018",
+   "name": "Kidney Renal Papillary Cell Carcinoma (TCGA, PanCancer Atlas)",
+   "allSamples": 283,
+   "sequencedSamples": 276,
+   "cnaSamples": 283,
+   "genes": {
+    "MTAP": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 283,
+     "deepDeletion": 7,
+     "deletion": 31,
+     "gain": 2,
+     "amplification": 0
+    },
+    "CDKN2A": {
+     "mutatedSamples": 1,
+     "cnaProfiled": 283,
+     "deepDeletion": 10,
+     "deletion": 28,
+     "gain": 2,
+     "amplification": 0
+    },
+    "CDKN2B": {
+     "mutatedSamples": 1,
+     "cnaProfiled": 283,
+     "deepDeletion": 10,
+     "deletion": 28,
+     "gain": 2,
+     "amplification": 0
+    },
+    "BAP1": {
+     "mutatedSamples": 14,
+     "cnaProfiled": 283,
+     "deepDeletion": 1,
+     "deletion": 26,
+     "gain": 71,
+     "amplification": 0
+    },
+    "RASA1": {
+     "mutatedSamples": 3,
+     "cnaProfiled": 283,
+     "deepDeletion": 0,
+     "deletion": 10,
+     "gain": 29,
+     "amplification": 1
+    },
+    "LATS1": {
+     "mutatedSamples": 2,
+     "cnaProfiled": 283,
+     "deepDeletion": 0,
+     "deletion": 30,
+     "gain": 5,
+     "amplification": 0
+    },
+    "LATS2": {
+     "mutatedSamples": 1,
+     "cnaProfiled": 283,
+     "deepDeletion": 0,
+     "deletion": 24,
+     "gain": 28,
+     "amplification": 1
+    },
+    "TP53": {
+     "mutatedSamples": 6,
+     "cnaProfiled": 283,
+     "deepDeletion": 1,
+     "deletion": 16,
+     "gain": 165,
+     "amplification": 0
+    },
+    "KRAS": {
+     "mutatedSamples": 5,
+     "cnaProfiled": 283,
+     "deepDeletion": 0,
+     "deletion": 1,
+     "gain": 112,
+     "amplification": 0
+    },
+    "EGFR": {
+     "mutatedSamples": 1,
+     "cnaProfiled": 283,
+     "deepDeletion": 0,
+     "deletion": 1,
+     "gain": 171,
+     "amplification": 2
+    }
+   }
+  },
+  {
+   "studyId": "laml_tcga_pan_can_atlas_2018",
+   "name": "Acute Myeloid Leukemia (TCGA, PanCancer Atlas)",
+   "allSamples": 200,
+   "sequencedSamples": 200,
+   "cnaSamples": 191,
+   "genes": {
+    "MTAP": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 191,
+     "deepDeletion": 1,
+     "deletion": 1,
+     "gain": 2,
+     "amplification": 0
+    },
+    "CDKN2A": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 191,
+     "deepDeletion": 2,
+     "deletion": 1,
+     "gain": 2,
+     "amplification": 0
+    },
+    "CDKN2B": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 191,
+     "deepDeletion": 2,
+     "deletion": 1,
+     "gain": 2,
+     "amplification": 0
+    },
+    "BAP1": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 191,
+     "deepDeletion": 0,
+     "deletion": 6,
+     "gain": 1,
+     "amplification": 0
+    },
+    "RASA1": {
+     "mutatedSamples": 4,
+     "cnaProfiled": 191,
+     "deepDeletion": 0,
+     "deletion": 12,
+     "gain": 0,
+     "amplification": 0
+    },
+    "LATS1": {
+     "mutatedSamples": 1,
+     "cnaProfiled": 191,
+     "deepDeletion": 0,
+     "deletion": 0,
+     "gain": 1,
+     "amplification": 0
+    },
+    "LATS2": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 191,
+     "deepDeletion": 0,
+     "deletion": 1,
+     "gain": 6,
+     "amplification": 0
+    },
+    "TP53": {
+     "mutatedSamples": 16,
+     "cnaProfiled": 191,
+     "deepDeletion": 2,
+     "deletion": 13,
+     "gain": 0,
+     "amplification": 1
+    },
+    "KRAS": {
+     "mutatedSamples": 10,
+     "cnaProfiled": 191,
+     "deepDeletion": 0,
+     "deletion": 5,
+     "gain": 0,
+     "amplification": 0
+    },
+    "EGFR": {
+     "mutatedSamples": 2,
+     "cnaProfiled": 191,
+     "deepDeletion": 1,
+     "deletion": 15,
+     "gain": 1,
+     "amplification": 0
+    }
+   }
+  },
+  {
+   "studyId": "lgg_tcga_pan_can_atlas_2018",
+   "name": "Brain Lower Grade Glioma (TCGA, PanCancer Atlas)",
+   "allSamples": 514,
+   "sequencedSamples": 514,
+   "cnaSamples": 511,
+   "genes": {
+    "MTAP": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 511,
+     "deepDeletion": 45,
+     "deletion": 130,
+     "gain": 10,
+     "amplification": 0
+    },
+    "CDKN2A": {
+     "mutatedSamples": 3,
+     "cnaProfiled": 511,
+     "deepDeletion": 55,
+     "deletion": 122,
+     "gain": 10,
+     "amplification": 0
+    },
+    "CDKN2B": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 511,
+     "deepDeletion": 56,
+     "deletion": 120,
+     "gain": 10,
+     "amplification": 0
+    },
+    "BAP1": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 511,
+     "deepDeletion": 7,
+     "deletion": 42,
+     "gain": 9,
+     "amplification": 1
+    },
+    "RASA1": {
+     "mutatedSamples": 4,
+     "cnaProfiled": 511,
+     "deepDeletion": 0,
+     "deletion": 36,
+     "gain": 10,
+     "amplification": 0
+    },
+    "LATS1": {
+     "mutatedSamples": 3,
+     "cnaProfiled": 511,
+     "deepDeletion": 2,
+     "deletion": 77,
+     "gain": 6,
+     "amplification": 0
+    },
+    "LATS2": {
+     "mutatedSamples": 5,
+     "cnaProfiled": 511,
+     "deepDeletion": 4,
+     "deletion": 120,
+     "gain": 3,
+     "amplification": 2
+    },
+    "TP53": {
+     "mutatedSamples": 249,
+     "cnaProfiled": 511,
+     "deepDeletion": 2,
+     "deletion": 15,
+     "gain": 21,
+     "amplification": 2
+    },
+    "KRAS": {
+     "mutatedSamples": 2,
+     "cnaProfiled": 511,
+     "deepDeletion": 0,
+     "deletion": 25,
+     "gain": 33,
+     "amplification": 11
+    },
+    "EGFR": {
+     "mutatedSamples": 35,
+     "cnaProfiled": 511,
+     "deepDeletion": 0,
+     "deletion": 4,
+     "gain": 87,
+     "amplification": 39
+    }
+   }
+  },
+  {
+   "studyId": "lihc_tcga_pan_can_atlas_2018",
+   "name": "Liver Hepatocellular Carcinoma (TCGA, PanCancer Atlas)",
+   "allSamples": 372,
+   "sequencedSamples": 366,
+   "cnaSamples": 367,
+   "genes": {
+    "MTAP": {
+     "mutatedSamples": 2,
+     "cnaProfiled": 367,
+     "deepDeletion": 10,
+     "deletion": 129,
+     "gain": 18,
+     "amplification": 1
+    },
+    "CDKN2A": {
+     "mutatedSamples": 9,
+     "cnaProfiled": 367,
+     "deepDeletion": 21,
+     "deletion": 130,
+     "gain": 17,
+     "amplification": 1
+    },
+    "CDKN2B": {
+     "mutatedSamples": 1,
+     "cnaProfiled": 367,
+     "deepDeletion": 18,
+     "deletion": 130,
+     "gain": 17,
+     "amplification": 1
+    },
+    "BAP1": {
+     "mutatedSamples": 20,
+     "cnaProfiled": 367,
+     "deepDeletion": 1,
+     "deletion": 65,
+     "gain": 38,
+     "amplification": 1
+    },
+    "RASA1": {
+     "mutatedSamples": 10,
+     "cnaProfiled": 367,
+     "deepDeletion": 1,
+     "deletion": 49,
+     "gain": 104,
+     "amplification": 0
+    },
+    "LATS1": {
+     "mutatedSamples": 5,
+     "cnaProfiled": 367,
+     "deepDeletion": 7,
+     "deletion": 130,
+     "gain": 40,
+     "amplification": 1
+    },
+    "LATS2": {
+     "mutatedSamples": 1,
+     "cnaProfiled": 367,
+     "deepDeletion": 1,
+     "deletion": 128,
+     "gain": 27,
+     "amplification": 2
+    },
+    "TP53": {
+     "mutatedSamples": 110,
+     "cnaProfiled": 367,
+     "deepDeletion": 9,
+     "deletion": 215,
+     "gain": 13,
+     "amplification": 0
+    },
+    "KRAS": {
+     "mutatedSamples": 5,
+     "cnaProfiled": 367,
+     "deepDeletion": 0,
+     "deletion": 69,
+     "gain": 37,
+     "amplification": 3
+    },
+    "EGFR": {
+     "mutatedSamples": 6,
+     "cnaProfiled": 367,
+     "deepDeletion": 0,
+     "deletion": 15,
+     "gain": 106,
+     "amplification": 4
+    }
+   }
+  },
+  {
+   "studyId": "luad_tcga_pan_can_atlas_2018",
+   "name": "Lung Adenocarcinoma (TCGA, PanCancer Atlas)",
+   "allSamples": 566,
+   "sequencedSamples": 566,
+   "cnaSamples": 511,
+   "genes": {
+    "MTAP": {
+     "mutatedSamples": 1,
+     "cnaProfiled": 511,
+     "deepDeletion": 62,
+     "deletion": 227,
+     "gain": 48,
+     "amplification": 0
+    },
+    "CDKN2A": {
+     "mutatedSamples": 25,
+     "cnaProfiled": 511,
+     "deepDeletion": 86,
+     "deletion": 207,
+     "gain": 49,
+     "amplification": 0
+    },
+    "CDKN2B": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 511,
+     "deepDeletion": 84,
+     "deletion": 207,
+     "gain": 50,
+     "amplification": 0
+    },
+    "BAP1": {
+     "mutatedSamples": 8,
+     "cnaProfiled": 511,
+     "deepDeletion": 0,
+     "deletion": 235,
+     "gain": 33,
+     "amplification": 0
+    },
+    "RASA1": {
+     "mutatedSamples": 11,
+     "cnaProfiled": 511,
+     "deepDeletion": 5,
+     "deletion": 206,
+     "gain": 85,
+     "amplification": 1
+    },
+    "LATS1": {
+     "mutatedSamples": 15,
+     "cnaProfiled": 511,
+     "deepDeletion": 3,
+     "deletion": 252,
+     "gain": 40,
+     "amplification": 0
+    },
+    "LATS2": {
+     "mutatedSamples": 11,
+     "cnaProfiled": 511,
+     "deepDeletion": 10,
+     "deletion": 282,
+     "gain": 39,
+     "amplification": 0
+    },
+    "TP53": {
+     "mutatedSamples": 295,
+     "cnaProfiled": 511,
+     "deepDeletion": 6,
+     "deletion": 264,
+     "gain": 39,
+     "amplification": 0
+    },
+    "KRAS": {
+     "mutatedSamples": 168,
+     "cnaProfiled": 511,
+     "deepDeletion": 0,
+     "deletion": 95,
+     "gain": 147,
+     "amplification": 29
+    },
+    "EGFR": {
+     "mutatedSamples": 70,
+     "cnaProfiled": 511,
+     "deepDeletion": 3,
+     "deletion": 33,
+     "gain": 243,
+     "amplification": 26
+    }
+   }
+  },
+  {
+   "studyId": "lusc_tcga_pan_can_atlas_2018",
+   "name": "Lung Squamous Cell Carcinoma (TCGA, PanCancer Atlas)",
+   "allSamples": 487,
+   "sequencedSamples": 484,
+   "cnaSamples": 487,
+   "genes": {
+    "MTAP": {
+     "mutatedSamples": 2,
+     "cnaProfiled": 487,
+     "deepDeletion": 95,
+     "deletion": 275,
+     "gain": 41,
+     "amplification": 2
+    },
+    "CDKN2A": {
+     "mutatedSamples": 73,
+     "cnaProfiled": 487,
+     "deepDeletion": 128,
+     "deletion": 252,
+     "gain": 35,
+     "amplification": 2
+    },
+    "CDKN2B": {
+     "mutatedSamples": 1,
+     "cnaProfiled": 487,
+     "deepDeletion": 127,
+     "deletion": 251,
+     "gain": 36,
+     "amplification": 2
+    },
+    "BAP1": {
+     "mutatedSamples": 4,
+     "cnaProfiled": 487,
+     "deepDeletion": 4,
+     "deletion": 419,
+     "gain": 4,
+     "amplification": 0
+    },
+    "RASA1": {
+     "mutatedSamples": 30,
+     "cnaProfiled": 487,
+     "deepDeletion": 8,
+     "deletion": 374,
+     "gain": 9,
+     "amplification": 0
+    },
+    "LATS1": {
+     "mutatedSamples": 18,
+     "cnaProfiled": 487,
+     "deepDeletion": 1,
+     "deletion": 129,
+     "gain": 91,
+     "amplification": 0
+    },
+    "LATS2": {
+     "mutatedSamples": 9,
+     "cnaProfiled": 487,
+     "deepDeletion": 2,
+     "deletion": 328,
+     "gain": 34,
+     "amplification": 0
+    },
+    "TP53": {
+     "mutatedSamples": 404,
+     "cnaProfiled": 487,
+     "deepDeletion": 2,
+     "deletion": 306,
+     "gain": 44,
+     "amplification": 1
+    },
+    "KRAS": {
+     "mutatedSamples": 7,
+     "cnaProfiled": 487,
+     "deepDeletion": 0,
+     "deletion": 32,
+     "gain": 223,
+     "amplification": 15
+    },
+    "EGFR": {
+     "mutatedSamples": 14,
+     "cnaProfiled": 487,
+     "deepDeletion": 2,
+     "deletion": 51,
+     "gain": 219,
+     "amplification": 31
+    }
+   }
+  },
+  {
+   "studyId": "meso_tcga_pan_can_atlas_2018",
+   "name": "Mesothelioma (TCGA, PanCancer Atlas)",
+   "allSamples": 87,
+   "sequencedSamples": 86,
+   "cnaSamples": 87,
+   "genes": {
+    "MTAP": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 87,
+     "deepDeletion": 28,
+     "deletion": 20,
+     "gain": 1,
+     "amplification": 0
+    },
+    "CDKN2A": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 87,
+     "deepDeletion": 39,
+     "deletion": 13,
+     "gain": 1,
+     "amplification": 0
+    },
+    "CDKN2B": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 87,
+     "deepDeletion": 37,
+     "deletion": 14,
+     "gain": 1,
+     "amplification": 0
+    },
+    "BAP1": {
+     "mutatedSamples": 18,
+     "cnaProfiled": 87,
+     "deepDeletion": 10,
+     "deletion": 38,
+     "gain": 7,
+     "amplification": 0
+    },
+    "RASA1": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 87,
+     "deepDeletion": 0,
+     "deletion": 15,
+     "gain": 10,
+     "amplification": 0
+    },
+    "LATS1": {
+     "mutatedSamples": 2,
+     "cnaProfiled": 87,
+     "deepDeletion": 0,
+     "deletion": 41,
+     "gain": 1,
+     "amplification": 0
+    },
+    "LATS2": {
+     "mutatedSamples": 8,
+     "cnaProfiled": 87,
+     "deepDeletion": 1,
+     "deletion": 37,
+     "gain": 2,
+     "amplification": 0
+    },
+    "TP53": {
+     "mutatedSamples": 14,
+     "cnaProfiled": 87,
+     "deepDeletion": 0,
+     "deletion": 28,
+     "gain": 3,
+     "amplification": 0
+    },
+    "KRAS": {
+     "mutatedSamples": 1,
+     "cnaProfiled": 87,
+     "deepDeletion": 0,
+     "deletion": 4,
+     "gain": 17,
+     "amplification": 2
+    },
+    "EGFR": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 87,
+     "deepDeletion": 0,
+     "deletion": 1,
+     "gain": 24,
+     "amplification": 0
+    }
+   }
+  },
+  {
+   "studyId": "ov_tcga_pan_can_atlas_2018",
+   "name": "Ovarian Serous Cystadenocarcinoma (TCGA, PanCancer Atlas)",
+   "allSamples": 585,
+   "sequencedSamples": 523,
+   "cnaSamples": 572,
+   "genes": {
+    "MTAP": {
+     "mutatedSamples": 1,
+     "cnaProfiled": 572,
+     "deepDeletion": 15,
+     "deletion": 247,
+     "gain": 121,
+     "amplification": 8
+    },
+    "CDKN2A": {
+     "mutatedSamples": 3,
+     "cnaProfiled": 572,
+     "deepDeletion": 15,
+     "deletion": 244,
+     "gain": 122,
+     "amplification": 10
+    },
+    "CDKN2B": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 572,
+     "deepDeletion": 15,
+     "deletion": 243,
+     "gain": 123,
+     "amplification": 10
+    },
+    "BAP1": {
+     "mutatedSamples": 5,
+     "cnaProfiled": 572,
+     "deepDeletion": 1,
+     "deletion": 190,
+     "gain": 101,
+     "amplification": 7
+    },
+    "RASA1": {
+     "mutatedSamples": 4,
+     "cnaProfiled": 572,
+     "deepDeletion": 21,
+     "deletion": 382,
+     "gain": 31,
+     "amplification": 1
+    },
+    "LATS1": {
+     "mutatedSamples": 8,
+     "cnaProfiled": 572,
+     "deepDeletion": 11,
+     "deletion": 356,
+     "gain": 63,
+     "amplification": 1
+    },
+    "LATS2": {
+     "mutatedSamples": 2,
+     "cnaProfiled": 572,
+     "deepDeletion": 4,
+     "deletion": 334,
+     "gain": 66,
+     "amplification": 0
+    },
+    "TP53": {
+     "mutatedSamples": 373,
+     "cnaProfiled": 572,
+     "deepDeletion": 2,
+     "deletion": 419,
+     "gain": 51,
+     "amplification": 7
+    },
+    "KRAS": {
+     "mutatedSamples": 6,
+     "cnaProfiled": 572,
+     "deepDeletion": 0,
+     "deletion": 51,
+     "gain": 255,
+     "amplification": 54
+    },
+    "EGFR": {
+     "mutatedSamples": 6,
+     "cnaProfiled": 572,
+     "deepDeletion": 2,
+     "deletion": 91,
+     "gain": 192,
+     "amplification": 4
+    }
+   }
+  },
+  {
+   "studyId": "paad_tcga_pan_can_atlas_2018",
+   "name": "Pancreatic Adenocarcinoma (TCGA, PanCancer Atlas)",
+   "allSamples": 184,
+   "sequencedSamples": 179,
+   "cnaSamples": 183,
+   "genes": {
+    "MTAP": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 183,
+     "deepDeletion": 40,
+     "deletion": 67,
+     "gain": 3,
+     "amplification": 1
+    },
+    "CDKN2A": {
+     "mutatedSamples": 35,
+     "cnaProfiled": 183,
+     "deepDeletion": 52,
+     "deletion": 63,
+     "gain": 2,
+     "amplification": 0
+    },
+    "CDKN2B": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 183,
+     "deepDeletion": 50,
+     "deletion": 65,
+     "gain": 2,
+     "amplification": 0
+    },
+    "BAP1": {
+     "mutatedSamples": 2,
+     "cnaProfiled": 183,
+     "deepDeletion": 1,
+     "deletion": 48,
+     "gain": 5,
+     "amplification": 0
+    },
+    "RASA1": {
+     "mutatedSamples": 3,
+     "cnaProfiled": 183,
+     "deepDeletion": 0,
+     "deletion": 34,
+     "gain": 13,
+     "amplification": 0
+    },
+    "LATS1": {
+     "mutatedSamples": 3,
+     "cnaProfiled": 183,
+     "deepDeletion": 1,
+     "deletion": 90,
+     "gain": 4,
+     "amplification": 0
+    },
+    "LATS2": {
+     "mutatedSamples": 2,
+     "cnaProfiled": 183,
+     "deepDeletion": 0,
+     "deletion": 19,
+     "gain": 28,
+     "amplification": 0
+    },
+    "TP53": {
+     "mutatedSamples": 107,
+     "cnaProfiled": 183,
+     "deepDeletion": 1,
+     "deletion": 89,
+     "gain": 8,
+     "amplification": 0
+    },
+    "KRAS": {
+     "mutatedSamples": 117,
+     "cnaProfiled": 183,
+     "deepDeletion": 0,
+     "deletion": 15,
+     "gain": 37,
+     "amplification": 8
+    },
+    "EGFR": {
+     "mutatedSamples": 1,
+     "cnaProfiled": 183,
+     "deepDeletion": 0,
+     "deletion": 5,
+     "gain": 53,
+     "amplification": 1
+    }
+   }
+  },
+  {
+   "studyId": "pcpg_tcga_pan_can_atlas_2018",
+   "name": "Pheochromocytoma and Paraganglioma (TCGA, PanCancer Atlas)",
+   "allSamples": 178,
+   "sequencedSamples": 178,
+   "cnaSamples": 161,
+   "genes": {
+    "MTAP": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 161,
+     "deepDeletion": 0,
+     "deletion": 11,
+     "gain": 4,
+     "amplification": 0
+    },
+    "CDKN2A": {
+     "mutatedSamples": 1,
+     "cnaProfiled": 161,
+     "deepDeletion": 0,
+     "deletion": 11,
+     "gain": 4,
+     "amplification": 0
+    },
+    "CDKN2B": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 161,
+     "deepDeletion": 0,
+     "deletion": 11,
+     "gain": 4,
+     "amplification": 0
+    },
+    "BAP1": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 161,
+     "deepDeletion": 0,
+     "deletion": 62,
+     "gain": 1,
+     "amplification": 1
+    },
+    "RASA1": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 161,
+     "deepDeletion": 0,
+     "deletion": 13,
+     "gain": 7,
+     "amplification": 0
+    },
+    "LATS1": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 161,
+     "deepDeletion": 1,
+     "deletion": 18,
+     "gain": 7,
+     "amplification": 0
+    },
+    "LATS2": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 161,
+     "deepDeletion": 0,
+     "deletion": 7,
+     "gain": 9,
+     "amplification": 1
+    },
+    "TP53": {
+     "mutatedSamples": 1,
+     "cnaProfiled": 161,
+     "deepDeletion": 2,
+     "deletion": 63,
+     "gain": 0,
+     "amplification": 0
+    },
+    "KRAS": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 161,
+     "deepDeletion": 0,
+     "deletion": 2,
+     "gain": 11,
+     "amplification": 0
+    },
+    "EGFR": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 161,
+     "deepDeletion": 0,
+     "deletion": 0,
+     "gain": 26,
+     "amplification": 1
+    }
+   }
+  },
+  {
+   "studyId": "prad_tcga_pan_can_atlas_2018",
+   "name": "Prostate Adenocarcinoma (TCGA, PanCancer Atlas)",
+   "allSamples": 494,
+   "sequencedSamples": 494,
+   "cnaSamples": 489,
+   "genes": {
+    "MTAP": {
+     "mutatedSamples": 1,
+     "cnaProfiled": 489,
+     "deepDeletion": 6,
+     "deletion": 33,
+     "gain": 29,
+     "amplification": 0
+    },
+    "CDKN2A": {
+     "mutatedSamples": 1,
+     "cnaProfiled": 489,
+     "deepDeletion": 6,
+     "deletion": 35,
+     "gain": 29,
+     "amplification": 0
+    },
+    "CDKN2B": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 489,
+     "deepDeletion": 6,
+     "deletion": 35,
+     "gain": 29,
+     "amplification": 0
+    },
+    "BAP1": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 489,
+     "deepDeletion": 2,
+     "deletion": 15,
+     "gain": 37,
+     "amplification": 0
+    },
+    "RASA1": {
+     "mutatedSamples": 1,
+     "cnaProfiled": 489,
+     "deepDeletion": 7,
+     "deletion": 66,
+     "gain": 9,
+     "amplification": 0
+    },
+    "LATS1": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 489,
+     "deepDeletion": 2,
+     "deletion": 52,
+     "gain": 7,
+     "amplification": 0
+    },
+    "LATS2": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 489,
+     "deepDeletion": 5,
+     "deletion": 66,
+     "gain": 19,
+     "amplification": 3
+    },
+    "TP53": {
+     "mutatedSamples": 57,
+     "cnaProfiled": 489,
+     "deepDeletion": 21,
+     "deletion": 142,
+     "gain": 0,
+     "amplification": 0
+    },
+    "KRAS": {
+     "mutatedSamples": 2,
+     "cnaProfiled": 489,
+     "deepDeletion": 1,
+     "deletion": 64,
+     "gain": 12,
+     "amplification": 3
+    },
+    "EGFR": {
+     "mutatedSamples": 3,
+     "cnaProfiled": 489,
+     "deepDeletion": 1,
+     "deletion": 7,
+     "gain": 98,
+     "amplification": 1
+    }
+   }
+  },
+  {
+   "studyId": "sarc_tcga_pan_can_atlas_2018",
+   "name": "Sarcoma (TCGA, PanCancer Atlas)",
+   "allSamples": 255,
+   "sequencedSamples": 255,
+   "cnaSamples": 253,
+   "genes": {
+    "MTAP": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 253,
+     "deepDeletion": 24,
+     "deletion": 82,
+     "gain": 37,
+     "amplification": 2
+    },
+    "CDKN2A": {
+     "mutatedSamples": 1,
+     "cnaProfiled": 253,
+     "deepDeletion": 38,
+     "deletion": 75,
+     "gain": 36,
+     "amplification": 1
+    },
+    "CDKN2B": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 253,
+     "deepDeletion": 38,
+     "deletion": 76,
+     "gain": 35,
+     "amplification": 1
+    },
+    "BAP1": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 253,
+     "deepDeletion": 4,
+     "deletion": 60,
+     "gain": 43,
+     "amplification": 0
+    },
+    "RASA1": {
+     "mutatedSamples": 2,
+     "cnaProfiled": 253,
+     "deepDeletion": 0,
+     "deletion": 41,
+     "gain": 64,
+     "amplification": 0
+    },
+    "LATS1": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 253,
+     "deepDeletion": 0,
+     "deletion": 48,
+     "gain": 55,
+     "amplification": 15
+    },
+    "LATS2": {
+     "mutatedSamples": 4,
+     "cnaProfiled": 253,
+     "deepDeletion": 2,
+     "deletion": 120,
+     "gain": 22,
+     "amplification": 5
+    },
+    "TP53": {
+     "mutatedSamples": 85,
+     "cnaProfiled": 253,
+     "deepDeletion": 25,
+     "deletion": 99,
+     "gain": 38,
+     "amplification": 1
+    },
+    "KRAS": {
+     "mutatedSamples": 2,
+     "cnaProfiled": 253,
+     "deepDeletion": 3,
+     "deletion": 67,
+     "gain": 51,
+     "amplification": 5
+    },
+    "EGFR": {
+     "mutatedSamples": 4,
+     "cnaProfiled": 253,
+     "deepDeletion": 0,
+     "deletion": 26,
+     "gain": 71,
+     "amplification": 5
+    }
+   }
+  },
+  {
+   "studyId": "skcm_tcga_pan_can_atlas_2018",
+   "name": "Skin Cutaneous Melanoma (TCGA, PanCancer Atlas)",
+   "allSamples": 448,
+   "sequencedSamples": 440,
+   "cnaSamples": 367,
+   "genes": {
+    "MTAP": {
+     "mutatedSamples": 6,
+     "cnaProfiled": 367,
+     "deepDeletion": 72,
+     "deletion": 199,
+     "gain": 12,
+     "amplification": 1
+    },
+    "CDKN2A": {
+     "mutatedSamples": 59,
+     "cnaProfiled": 367,
+     "deepDeletion": 112,
+     "deletion": 166,
+     "gain": 9,
+     "amplification": 1
+    },
+    "CDKN2B": {
+     "mutatedSamples": 1,
+     "cnaProfiled": 367,
+     "deepDeletion": 108,
+     "deletion": 168,
+     "gain": 9,
+     "amplification": 2
+    },
+    "BAP1": {
+     "mutatedSamples": 17,
+     "cnaProfiled": 367,
+     "deepDeletion": 0,
+     "deletion": 74,
+     "gain": 65,
+     "amplification": 1
+    },
+    "RASA1": {
+     "mutatedSamples": 20,
+     "cnaProfiled": 367,
+     "deepDeletion": 3,
+     "deletion": 98,
+     "gain": 52,
+     "amplification": 1
+    },
+    "LATS1": {
+     "mutatedSamples": 16,
+     "cnaProfiled": 367,
+     "deepDeletion": 3,
+     "deletion": 220,
+     "gain": 20,
+     "amplification": 0
+    },
+    "LATS2": {
+     "mutatedSamples": 24,
+     "cnaProfiled": 367,
+     "deepDeletion": 2,
+     "deletion": 86,
+     "gain": 90,
+     "amplification": 1
+    },
+    "TP53": {
+     "mutatedSamples": 72,
+     "cnaProfiled": 367,
+     "deepDeletion": 3,
+     "deletion": 135,
+     "gain": 35,
+     "amplification": 0
+    },
+    "KRAS": {
+     "mutatedSamples": 10,
+     "cnaProfiled": 367,
+     "deepDeletion": 0,
+     "deletion": 50,
+     "gain": 71,
+     "amplification": 5
+    },
+    "EGFR": {
+     "mutatedSamples": 35,
+     "cnaProfiled": 367,
+     "deepDeletion": 1,
+     "deletion": 20,
+     "gain": 199,
+     "amplification": 2
+    }
+   }
+  },
+  {
+   "studyId": "stad_tcga_pan_can_atlas_2018",
+   "name": "Stomach Adenocarcinoma (TCGA, PanCancer Atlas)",
+   "allSamples": 440,
+   "sequencedSamples": 436,
+   "cnaSamples": 438,
+   "genes": {
+    "MTAP": {
+     "mutatedSamples": 2,
+     "cnaProfiled": 438,
+     "deepDeletion": 41,
+     "deletion": 146,
+     "gain": 44,
+     "amplification": 1
+    },
+    "CDKN2A": {
+     "mutatedSamples": 18,
+     "cnaProfiled": 438,
+     "deepDeletion": 50,
+     "deletion": 142,
+     "gain": 43,
+     "amplification": 1
+    },
+    "CDKN2B": {
+     "mutatedSamples": 2,
+     "cnaProfiled": 438,
+     "deepDeletion": 48,
+     "deletion": 144,
+     "gain": 43,
+     "amplification": 1
+    },
+    "BAP1": {
+     "mutatedSamples": 13,
+     "cnaProfiled": 438,
+     "deepDeletion": 6,
+     "deletion": 146,
+     "gain": 28,
+     "amplification": 0
+    },
+    "RASA1": {
+     "mutatedSamples": 23,
+     "cnaProfiled": 438,
+     "deepDeletion": 7,
+     "deletion": 160,
+     "gain": 20,
+     "amplification": 0
+    },
+    "LATS1": {
+     "mutatedSamples": 15,
+     "cnaProfiled": 438,
+     "deepDeletion": 0,
+     "deletion": 80,
+     "gain": 69,
+     "amplification": 5
+    },
+    "LATS2": {
+     "mutatedSamples": 17,
+     "cnaProfiled": 438,
+     "deepDeletion": 2,
+     "deletion": 53,
+     "gain": 152,
+     "amplification": 5
+    },
+    "TP53": {
+     "mutatedSamples": 213,
+     "cnaProfiled": 438,
+     "deepDeletion": 5,
+     "deletion": 175,
+     "gain": 18,
+     "amplification": 1
+    },
+    "KRAS": {
+     "mutatedSamples": 40,
+     "cnaProfiled": 438,
+     "deepDeletion": 0,
+     "deletion": 49,
+     "gain": 91,
+     "amplification": 35
+    },
+    "EGFR": {
+     "mutatedSamples": 21,
+     "cnaProfiled": 438,
+     "deepDeletion": 1,
+     "deletion": 8,
+     "gain": 189,
+     "amplification": 23
+    }
+   }
+  },
+  {
+   "studyId": "tgct_tcga_pan_can_atlas_2018",
+   "name": "Testicular Germ Cell Tumors (TCGA, PanCancer Atlas)",
+   "allSamples": 149,
+   "sequencedSamples": 149,
+   "cnaSamples": 149,
+   "genes": {
+    "MTAP": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 149,
+     "deepDeletion": 0,
+     "deletion": 61,
+     "gain": 18,
+     "amplification": 1
+    },
+    "CDKN2A": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 149,
+     "deepDeletion": 0,
+     "deletion": 61,
+     "gain": 18,
+     "amplification": 1
+    },
+    "CDKN2B": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 149,
+     "deepDeletion": 0,
+     "deletion": 61,
+     "gain": 18,
+     "amplification": 1
+    },
+    "BAP1": {
+     "mutatedSamples": 1,
+     "cnaProfiled": 149,
+     "deepDeletion": 0,
+     "deletion": 30,
+     "gain": 28,
+     "amplification": 1
+    },
+    "RASA1": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 149,
+     "deepDeletion": 0,
+     "deletion": 104,
+     "gain": 3,
+     "amplification": 0
+    },
+    "LATS1": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 149,
+     "deepDeletion": 0,
+     "deletion": 24,
+     "gain": 21,
+     "amplification": 0
+    },
+    "LATS2": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 149,
+     "deepDeletion": 0,
+     "deletion": 114,
+     "gain": 0,
+     "amplification": 0
+    },
+    "TP53": {
+     "mutatedSamples": 1,
+     "cnaProfiled": 149,
+     "deepDeletion": 0,
+     "deletion": 43,
+     "gain": 38,
+     "amplification": 0
+    },
+    "KRAS": {
+     "mutatedSamples": 12,
+     "cnaProfiled": 149,
+     "deepDeletion": 0,
+     "deletion": 0,
+     "gain": 133,
+     "amplification": 13
+    },
+    "EGFR": {
+     "mutatedSamples": 1,
+     "cnaProfiled": 149,
+     "deepDeletion": 0,
+     "deletion": 2,
+     "gain": 120,
+     "amplification": 0
+    }
+   }
+  },
+  {
+   "studyId": "thca_tcga_pan_can_atlas_2018",
+   "name": "Thyroid Carcinoma (TCGA, PanCancer Atlas)",
+   "allSamples": 500,
+   "sequencedSamples": 490,
+   "cnaSamples": 497,
+   "genes": {
+    "MTAP": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 497,
+     "deepDeletion": 1,
+     "deletion": 20,
+     "gain": 4,
+     "amplification": 0
+    },
+    "CDKN2A": {
+     "mutatedSamples": 1,
+     "cnaProfiled": 497,
+     "deepDeletion": 0,
+     "deletion": 20,
+     "gain": 4,
+     "amplification": 0
+    },
+    "CDKN2B": {
+     "mutatedSamples": 1,
+     "cnaProfiled": 497,
+     "deepDeletion": 0,
+     "deletion": 20,
+     "gain": 4,
+     "amplification": 0
+    },
+    "BAP1": {
+     "mutatedSamples": 1,
+     "cnaProfiled": 497,
+     "deepDeletion": 0,
+     "deletion": 3,
+     "gain": 3,
+     "amplification": 0
+    },
+    "RASA1": {
+     "mutatedSamples": 2,
+     "cnaProfiled": 497,
+     "deepDeletion": 0,
+     "deletion": 0,
+     "gain": 17,
+     "amplification": 0
+    },
+    "LATS1": {
+     "mutatedSamples": 1,
+     "cnaProfiled": 497,
+     "deepDeletion": 0,
+     "deletion": 6,
+     "gain": 2,
+     "amplification": 0
+    },
+    "LATS2": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 497,
+     "deepDeletion": 1,
+     "deletion": 12,
+     "gain": 5,
+     "amplification": 0
+    },
+    "TP53": {
+     "mutatedSamples": 2,
+     "cnaProfiled": 497,
+     "deepDeletion": 2,
+     "deletion": 5,
+     "gain": 16,
+     "amplification": 0
+    },
+    "KRAS": {
+     "mutatedSamples": 4,
+     "cnaProfiled": 497,
+     "deepDeletion": 0,
+     "deletion": 0,
+     "gain": 14,
+     "amplification": 0
+    },
+    "EGFR": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 497,
+     "deepDeletion": 0,
+     "deletion": 0,
+     "gain": 18,
+     "amplification": 0
+    }
+   }
+  },
+  {
+   "studyId": "thym_tcga_pan_can_atlas_2018",
+   "name": "Thymoma (TCGA, PanCancer Atlas)",
+   "allSamples": 123,
+   "sequencedSamples": 123,
+   "cnaSamples": 123,
+   "genes": {
+    "MTAP": {
+     "mutatedSamples": 1,
+     "cnaProfiled": 123,
+     "deepDeletion": 4,
+     "deletion": 6,
+     "gain": 10,
+     "amplification": 0
+    },
+    "CDKN2A": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 123,
+     "deepDeletion": 5,
+     "deletion": 6,
+     "gain": 10,
+     "amplification": 0
+    },
+    "CDKN2B": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 123,
+     "deepDeletion": 5,
+     "deletion": 6,
+     "gain": 10,
+     "amplification": 0
+    },
+    "BAP1": {
+     "mutatedSamples": 1,
+     "cnaProfiled": 123,
+     "deepDeletion": 0,
+     "deletion": 13,
+     "gain": 0,
+     "amplification": 0
+    },
+    "RASA1": {
+     "mutatedSamples": 1,
+     "cnaProfiled": 123,
+     "deepDeletion": 0,
+     "deletion": 2,
+     "gain": 10,
+     "amplification": 0
+    },
+    "LATS1": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 123,
+     "deepDeletion": 2,
+     "deletion": 21,
+     "gain": 0,
+     "amplification": 0
+    },
+    "LATS2": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 123,
+     "deepDeletion": 0,
+     "deletion": 13,
+     "gain": 1,
+     "amplification": 0
+    },
+    "TP53": {
+     "mutatedSamples": 4,
+     "cnaProfiled": 123,
+     "deepDeletion": 1,
+     "deletion": 14,
+     "gain": 2,
+     "amplification": 0
+    },
+    "KRAS": {
+     "mutatedSamples": 1,
+     "cnaProfiled": 123,
+     "deepDeletion": 0,
+     "deletion": 8,
+     "gain": 4,
+     "amplification": 0
+    },
+    "EGFR": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 123,
+     "deepDeletion": 0,
+     "deletion": 3,
+     "gain": 15,
+     "amplification": 0
+    }
+   }
+  },
+  {
+   "studyId": "ucec_tcga_pan_can_atlas_2018",
+   "name": "Uterine Corpus Endometrial Carcinoma (TCGA, PanCancer Atlas)",
+   "allSamples": 529,
+   "sequencedSamples": 517,
+   "cnaSamples": 523,
+   "genes": {
+    "MTAP": {
+     "mutatedSamples": 15,
+     "cnaProfiled": 523,
+     "deepDeletion": 0,
+     "deletion": 76,
+     "gain": 40,
+     "amplification": 4
+    },
+    "CDKN2A": {
+     "mutatedSamples": 6,
+     "cnaProfiled": 523,
+     "deepDeletion": 0,
+     "deletion": 77,
+     "gain": 40,
+     "amplification": 4
+    },
+    "CDKN2B": {
+     "mutatedSamples": 2,
+     "cnaProfiled": 523,
+     "deepDeletion": 0,
+     "deletion": 77,
+     "gain": 40,
+     "amplification": 4
+    },
+    "BAP1": {
+     "mutatedSamples": 29,
+     "cnaProfiled": 523,
+     "deepDeletion": 1,
+     "deletion": 62,
+     "gain": 52,
+     "amplification": 9
+    },
+    "RASA1": {
+     "mutatedSamples": 59,
+     "cnaProfiled": 523,
+     "deepDeletion": 3,
+     "deletion": 100,
+     "gain": 12,
+     "amplification": 0
+    },
+    "LATS1": {
+     "mutatedSamples": 46,
+     "cnaProfiled": 523,
+     "deepDeletion": 0,
+     "deletion": 43,
+     "gain": 68,
+     "amplification": 0
+    },
+    "LATS2": {
+     "mutatedSamples": 41,
+     "cnaProfiled": 523,
+     "deepDeletion": 2,
+     "deletion": 88,
+     "gain": 29,
+     "amplification": 1
+    },
+    "TP53": {
+     "mutatedSamples": 193,
+     "cnaProfiled": 523,
+     "deepDeletion": 2,
+     "deletion": 123,
+     "gain": 18,
+     "amplification": 1
+    },
+    "KRAS": {
+     "mutatedSamples": 99,
+     "cnaProfiled": 523,
+     "deepDeletion": 0,
+     "deletion": 36,
+     "gain": 76,
+     "amplification": 10
+    },
+    "EGFR": {
+     "mutatedSamples": 36,
+     "cnaProfiled": 523,
+     "deepDeletion": 0,
+     "deletion": 35,
+     "gain": 72,
+     "amplification": 5
+    }
+   }
+  },
+  {
+   "studyId": "ucs_tcga_pan_can_atlas_2018",
+   "name": "Uterine Carcinosarcoma (TCGA, PanCancer Atlas)",
+   "allSamples": 57,
+   "sequencedSamples": 57,
+   "cnaSamples": 56,
+   "genes": {
+    "MTAP": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 56,
+     "deepDeletion": 1,
+     "deletion": 32,
+     "gain": 7,
+     "amplification": 0
+    },
+    "CDKN2A": {
+     "mutatedSamples": 1,
+     "cnaProfiled": 56,
+     "deepDeletion": 1,
+     "deletion": 32,
+     "gain": 7,
+     "amplification": 0
+    },
+    "CDKN2B": {
+     "mutatedSamples": 1,
+     "cnaProfiled": 56,
+     "deepDeletion": 1,
+     "deletion": 32,
+     "gain": 7,
+     "amplification": 0
+    },
+    "BAP1": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 56,
+     "deepDeletion": 0,
+     "deletion": 33,
+     "gain": 9,
+     "amplification": 0
+    },
+    "RASA1": {
+     "mutatedSamples": 2,
+     "cnaProfiled": 56,
+     "deepDeletion": 0,
+     "deletion": 29,
+     "gain": 5,
+     "amplification": 0
+    },
+    "LATS1": {
+     "mutatedSamples": 1,
+     "cnaProfiled": 56,
+     "deepDeletion": 0,
+     "deletion": 7,
+     "gain": 26,
+     "amplification": 0
+    },
+    "LATS2": {
+     "mutatedSamples": 1,
+     "cnaProfiled": 56,
+     "deepDeletion": 1,
+     "deletion": 29,
+     "gain": 10,
+     "amplification": 1
+    },
+    "TP53": {
+     "mutatedSamples": 52,
+     "cnaProfiled": 56,
+     "deepDeletion": 0,
+     "deletion": 42,
+     "gain": 4,
+     "amplification": 1
+    },
+    "KRAS": {
+     "mutatedSamples": 7,
+     "cnaProfiled": 56,
+     "deepDeletion": 0,
+     "deletion": 11,
+     "gain": 23,
+     "amplification": 4
+    },
+    "EGFR": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 56,
+     "deepDeletion": 0,
+     "deletion": 9,
+     "gain": 23,
+     "amplification": 0
+    }
+   }
+  },
+  {
+   "studyId": "uvm_tcga_pan_can_atlas_2018",
+   "name": "Uveal Melanoma (TCGA, PanCancer Atlas)",
+   "allSamples": 80,
+   "sequencedSamples": 80,
+   "cnaSamples": 80,
+   "genes": {
+    "MTAP": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 80,
+     "deepDeletion": 0,
+     "deletion": 8,
+     "gain": 5,
+     "amplification": 0
+    },
+    "CDKN2A": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 80,
+     "deepDeletion": 0,
+     "deletion": 8,
+     "gain": 5,
+     "amplification": 0
+    },
+    "CDKN2B": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 80,
+     "deepDeletion": 0,
+     "deletion": 8,
+     "gain": 5,
+     "amplification": 0
+    },
+    "BAP1": {
+     "mutatedSamples": 13,
+     "cnaProfiled": 80,
+     "deepDeletion": 0,
+     "deletion": 44,
+     "gain": 0,
+     "amplification": 0
+    },
+    "RASA1": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 80,
+     "deepDeletion": 0,
+     "deletion": 3,
+     "gain": 3,
+     "amplification": 0
+    },
+    "LATS1": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 80,
+     "deepDeletion": 6,
+     "deletion": 18,
+     "gain": 6,
+     "amplification": 0
+    },
+    "LATS2": {
+     "mutatedSamples": 1,
+     "cnaProfiled": 80,
+     "deepDeletion": 0,
+     "deletion": 3,
+     "gain": 6,
+     "amplification": 0
+    },
+    "TP53": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 80,
+     "deepDeletion": 0,
+     "deletion": 2,
+     "gain": 8,
+     "amplification": 0
+    },
+    "KRAS": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 80,
+     "deepDeletion": 0,
+     "deletion": 2,
+     "gain": 3,
+     "amplification": 0
+    },
+    "EGFR": {
+     "mutatedSamples": 0,
+     "cnaProfiled": 80,
+     "deepDeletion": 0,
+     "deletion": 0,
+     "gain": 9,
+     "amplification": 0
+    }
+   }
+  }
+ ]
+}
