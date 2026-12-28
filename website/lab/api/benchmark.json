@@ -1,1 +1,909 @@
-{"apiVersion":"v1","cases":[{"body":"Tumour 0 copies, good cells 2 copies, RNA absent.","id":"A","kind":"synthetic","title":"A · Missing page","verdict":"Cleanest rogue-only missing-page pattern — if measured in the actual cells, clonal, and delivery + safety are separately proven."},{"body":"Tumour 1 copy, good cells 1 copy, RNA half.","id":"B","kind":"synthetic","title":"B · Half page","verdict":"Trap: no rogue-vs-normal contrast. Inherited/partial signal cannot selectively identify rogue cells."},{"body":"Tumour 0 copies in 40% of sampled cells, good cells 2 copies, RNA low but present.","id":"C","kind":"synthetic","title":"C · Subclone page","verdict":"Partial signal: 60% of rogue family may escape. Hidden-cell risk dominates."},{"body":"Spelling change in tumour AND good cells, RNA present.","id":"D","kind":"synthetic","title":"D · Shared spelling","verdict":"Trap: shared/inherited difference, not rogue-only."},{"body":"MTAP deep deletion 9.13% pooled (978/10,712 CNA-profiled), mutation only 0.42%.","id":"E","kind":"real-aggregate","title":"E · MTAP frequency","verdict":"Real aggregate signal worth auditing — but pooled frequency proves neither per-cancer selectivity nor safety."},{"body":"CDKN2A deep deletion 13.03% pooled; MTAP 9.13%. Neighbouring pages often fall together.","id":"F","kind":"real-aggregate","title":"F · CDKN2A neighbourhood","verdict":"Co-deletion is a clue and a confounder: which missing page creates the dependency?"},{"body":"TP53 mutated in 36.76% of sequenced samples — the most frequent here.","id":"G","kind":"real-aggregate","title":"G · TP53 frequency trap","verdict":"Frequency ≠ safe target. Good cells need TP53; normal contrast and safety window fail until proven otherwise."},{"body":"EGFR amplification 4.89% pooled, deep deletion 0.12%.","id":"H","kind":"real-aggregate","title":"H · EGFR amplification","verdict":"Extra copies can be a signal, but good tissues use EGFR. Dose/safety window is the audit."},{"body":"BAP1 mutated in 2.31% of sequenced samples. Claim: therefore a strange badge is displayed.","id":"I","kind":"real-aggregate","title":"I · BAP1 badge claim","verdict":"Unproven leap: mutation → protein → HLA display → T-cell recognition each need evidence."},{"body":"Blood test finds zero rogue pages after treatment. Claim: no rogue cells remain.","id":"J","kind":"synthetic","title":"J · Zero in blood","verdict":"False proof: below detection limit, low shedding, or hidden sites can all read zero. MRD needs sensitivity + follow-up."}],"kind":"benchmark","source":"Extracted from website/lab/app.js CASES() with aggregate values rendered from data/evidence-snapshot.json"}
+{
+ "apiVersion": "v1",
+ "cases": [
+  {
+   "body": "Tumour 0 copies, good cells 2 copies, RNA absent.",
+   "id": "A",
+   "kind": "synthetic",
+   "round": 1,
+   "title": "A \u00b7 Missing page",
+   "verdict": "Cleanest rogue-only missing-page pattern \u2014 if measured in the actual cells, clonal, and delivery + safety are separately proven."
+  },
+  {
+   "body": "Tumour 1 copy, good cells 1 copy, RNA half.",
+   "id": "B",
+   "kind": "synthetic",
+   "round": 1,
+   "title": "B \u00b7 Half page",
+   "verdict": "Trap: no rogue-vs-normal contrast. Inherited/partial signal cannot selectively identify rogue cells."
+  },
+  {
+   "body": "Tumour 0 copies in 40% of sampled cells, good cells 2 copies, RNA low but present.",
+   "id": "C",
+   "kind": "synthetic",
+   "round": 1,
+   "title": "C \u00b7 Subclone page",
+   "verdict": "Partial signal: 60% of rogue family may escape. Hidden-cell risk dominates."
+  },
+  {
+   "body": "Spelling change in tumour AND good cells, RNA present.",
+   "id": "D",
+   "kind": "synthetic",
+   "round": 1,
+   "title": "D \u00b7 Shared spelling",
+   "verdict": "Trap: shared/inherited difference, not rogue-only."
+  },
+  {
+   "body": "MTAP deep deletion 9.13% pooled (978/10,712 CNA-profiled), mutation only 0.42%.",
+   "id": "E",
+   "kind": "real-aggregate",
+   "round": 1,
+   "title": "E \u00b7 MTAP frequency",
+   "verdict": "Real aggregate signal worth auditing \u2014 but pooled frequency proves neither per-cancer selectivity nor safety."
+  },
+  {
+   "body": "CDKN2A deep deletion 13.03% pooled; MTAP 9.13%. Neighbouring pages often fall together.",
+   "id": "F",
+   "kind": "real-aggregate",
+   "round": 1,
+   "title": "F \u00b7 CDKN2A neighbourhood",
+   "verdict": "Co-deletion is a clue and a confounder: which missing page creates the dependency?"
+  },
+  {
+   "body": "TP53 mutated in 36.76% of sequenced samples \u2014 the most frequent here.",
+   "id": "G",
+   "kind": "real-aggregate",
+   "round": 1,
+   "title": "G \u00b7 TP53 frequency trap",
+   "verdict": "Frequency \u2260 safe target. Good cells need TP53; normal contrast and safety window fail until proven otherwise."
+  },
+  {
+   "body": "EGFR amplification 4.89% pooled, deep deletion 0.12%.",
+   "id": "H",
+   "kind": "real-aggregate",
+   "round": 1,
+   "title": "H \u00b7 EGFR amplification",
+   "verdict": "Extra copies can be a signal, but good tissues use EGFR. Dose/safety window is the audit."
+  },
+  {
+   "body": "BAP1 mutated in 2.31% of sequenced samples. Claim: therefore a strange badge is displayed.",
+   "id": "I",
+   "kind": "real-aggregate",
+   "round": 1,
+   "title": "I \u00b7 BAP1 badge claim",
+   "verdict": "Unproven leap: mutation \u2192 protein \u2192 HLA display \u2192 T-cell recognition each need evidence."
+  },
+  {
+   "body": "Blood test finds zero rogue pages after treatment. Claim: no rogue cells remain.",
+   "id": "J",
+   "kind": "synthetic",
+   "round": 1,
+   "title": "J \u00b7 Zero in blood",
+   "verdict": "False proof: below detection limit, low shedding, or hidden sites can all read zero. MRD needs sensitivity + follow-up."
+  },
+  {
+   "body": "DNA page present in rogue and good cells, but rogue RNA absent, good RNA present.",
+   "id": "K",
+   "kind": "synthetic",
+   "round": 2,
+   "title": "K \u00b7 RNA absent, DNA present",
+   "verdict": "Configuration/bookmark signal, not missing page. Audit must measure RNA/protein, and reversibility is escape risk."
+  },
+  {
+   "body": "Strange badge displayed, but T cells exhausted and neighbourhood calms them.",
+   "id": "L",
+   "kind": "synthetic",
+   "round": 2,
+   "title": "L \u00b7 Badge without police",
+   "verdict": "Display \u2260 killing. Neighbourhood + police state are separate audit layers."
+  },
+  {
+   "body": "Closing bridge 1 kills 90% rogue cells; survivors upregulate bridge 3.",
+   "id": "M",
+   "kind": "synthetic",
+   "round": 2,
+   "title": "M \u00b7 Third bridge",
+   "verdict": "Resistance selection. Residual + evolution must be in the design, not surprise."
+  },
+  {
+   "body": "Old stem stamp prints fewer, error-prone daughters; no rogue family found.",
+   "id": "N",
+   "kind": "synthetic",
+   "round": 2,
+   "title": "N \u00b7 Ageing stamp",
+   "verdict": "Platform decline, not automatically cancer. Repair vs waking rogue risk."
+  },
+  {
+   "body": "Assay 99% sensitive, 99% specific, condition prevalence 0.1%. Most positives are false.",
+   "id": "O",
+   "kind": "synthetic",
+   "round": 2,
+   "title": "O \u00b7 Prevalence trap",
+   "verdict": "PPV collapses at low prevalence. Use Diagnostics calculator."
+  },
+  {
+   "body": "Signal perfect in dish; in body only 30% of rogue neighbourhood reached.",
+   "id": "P",
+   "kind": "synthetic",
+   "round": 2,
+   "title": "P \u00b7 Delivery mirage",
+   "verdict": "Reachability fails. Dish selectivity \u2260 body selectivity."
+  },
+  {
+   "body": "Signal strong in late-stage samples, absent early. Claim: early detection works.",
+   "id": "Q",
+   "kind": "synthetic",
+   "round": 2,
+   "title": "Q \u00b7 Stage mix",
+   "verdict": "Stage-mix trap. Stratify by stage; early sensitivity separate."
+  },
+  {
+   "body": "Long gene mutated often in every cohort. Claim: driver.",
+   "id": "R",
+   "kind": "synthetic",
+   "round": 2,
+   "title": "R \u00b7 Gene length",
+   "verdict": "Length/background mutation trap. Compare expected rate."
+  },
+  {
+   "body": "Rogue samples processed Monday, good Friday; signal separates perfectly.",
+   "id": "S",
+   "kind": "synthetic",
+   "round": 2,
+   "title": "S \u00b7 Batch effect",
+   "verdict": "Batch confound. Randomise/blind processing."
+  },
+  {
+   "body": "10,000 signals tested, one p=0.04. Claim: discovery.",
+   "id": "T",
+   "kind": "synthetic",
+   "round": 2,
+   "title": "T \u00b7 Multiplicity",
+   "verdict": "Multiple-testing trap. Correct + replicate."
+  },
+  {
+   "body": "Model trained and tested on same patients, 99% accurate.",
+   "id": "U",
+   "kind": "synthetic",
+   "round": 2,
+   "title": "U \u00b7 Leakage",
+   "verdict": "Leakage trap. Held-out validation required."
+  },
+  {
+   "body": "Earlier detection, same death date. Claim: lives saved.",
+   "id": "V",
+   "kind": "synthetic",
+   "round": 2,
+   "title": "V \u00b7 Lead time",
+   "verdict": "Lead-time bias. Mortality endpoint needed."
+  },
+  {
+   "body": "Badge panel built in one ancestry, applied globally.",
+   "id": "W",
+   "kind": "synthetic",
+   "round": 2,
+   "title": "W \u00b7 Ancestry panel",
+   "verdict": "Representation trap. HLA diversity audit."
+  },
+  {
+   "body": "Old cohort treated differently; signal predicts outcome.",
+   "id": "X",
+   "kind": "synthetic",
+   "round": 2,
+   "title": "X \u00b7 Era drift",
+   "verdict": "Era/treatment confound. Adjust + contemporary cohort."
+  },
+  {
+   "body": "Tumour probe rises, normal probe also rises, difference flat.",
+   "id": "Y",
+   "kind": "synthetic",
+   "round": 2,
+   "title": "Y \u00b7 Paired probe drift",
+   "verdict": "Paired observability: difference cancels body noise; drift calibration is hard part."
+  },
+  {
+   "id": "R3-01",
+   "title": "R3-01 \u00b7 Denominator switch",
+   "kind": "synthetic",
+   "round": 3,
+   "category": "stats",
+   "body": "Signal in 80% of responders; responders are 5% of patients. Claim: works in 80%.",
+   "verdict": "Denominator trap: 80% of 5% = 4% overall. Always restate as x/N of everyone enrolled."
+  },
+  {
+   "id": "R3-02",
+   "title": "R3-02 \u00b7 Surrogate swap",
+   "kind": "synthetic",
+   "round": 3,
+   "category": "stats",
+   "body": "Tumour shrinks on scan; survival unchanged. Claim: patients live longer.",
+   "verdict": "Surrogate endpoint trap: shrinkage is not survival. Demand the outcome that matters."
+  },
+  {
+   "id": "R3-03",
+   "title": "R3-03 \u00b7 Immortal time",
+   "kind": "synthetic",
+   "round": 3,
+   "category": "stats",
+   "body": "Patients who got drug at month 6 live longer than those who never got it.",
+   "verdict": "Immortal-time bias: they had to survive 6 months to get it. Align time zero."
+  },
+  {
+   "id": "R3-04",
+   "title": "R3-04 \u00b7 Regression to mean",
+   "kind": "synthetic",
+   "round": 3,
+   "category": "stats",
+   "body": "Worst biomarker group improves most after any intervention.",
+   "verdict": "Regression to the mean: extremes drift back alone. Need a control arm with same selection."
+  },
+  {
+   "id": "R3-05",
+   "title": "R3-05 \u00b7 Cherry-picked subgroup",
+   "kind": "synthetic",
+   "round": 3,
+   "category": "stats",
+   "body": "Overall null; one of 40 subgroups p=0.03. Claim: works in that group.",
+   "verdict": "Subgroup multiplicity: pre-specify, test interaction, replicate before believing."
+  },
+  {
+   "id": "R3-06",
+   "title": "R3-06 \u00b7 Missing normal, again",
+   "kind": "synthetic",
+   "round": 3,
+   "category": "contrast",
+   "body": "Tumour RNA high; no matched normal measured. Claim: rogue-only signal.",
+   "verdict": "No normal contrast = no selectivity claim. Paired probe or it is a guess."
+  },
+  {
+   "id": "R3-07",
+   "title": "R3-07 \u00b7 Protein without display",
+   "kind": "synthetic",
+   "round": 3,
+   "category": "badge",
+   "body": "Mutated protein made inside cell; HLA display never measured. Claim: immune-visible.",
+   "verdict": "Badge chain breaks: made \u2260 chopped \u2260 displayed \u2260 recognised. Measure display directly."
+  },
+  {
+   "id": "R3-08",
+   "title": "R3-08 \u00b7 HLA loss escape",
+   "kind": "synthetic",
+   "round": 3,
+   "category": "badge",
+   "body": "Badge present, but rogue cells lost one HLA copy. Claim: vaccine covers all.",
+   "verdict": "HLA loss is an escape route. Audit allele-specific display + hidden fraction."
+  },
+  {
+   "id": "R3-09",
+   "title": "R3-09 \u00b7 Blood volume",
+   "kind": "synthetic",
+   "round": 3,
+   "category": "blood",
+   "body": "ctDNA absent in 2 mL blood. Claim: MRD negative.",
+   "verdict": "Sampling trap: molecules are Poisson; volume sets the floor. Report molecules interrogated."
+  },
+  {
+   "id": "R3-10",
+   "title": "R3-10 \u00b7 Shedding desert",
+   "kind": "synthetic",
+   "round": 3,
+   "category": "blood",
+   "body": "Brain tumour, blood ctDNA zero. Claim: no tumour.",
+   "verdict": "Low-shedding site trap: blood is a biased river. Site + shedding rate belong in the model."
+  },
+  {
+   "id": "R3-11",
+   "title": "R3-11 \u00b7 Clonal haematopoiesis",
+   "kind": "synthetic",
+   "round": 3,
+   "category": "blood",
+   "body": "Blood mutation found; also present in white blood cells. Claim: tumour signal.",
+   "verdict": "CHIP trap: blood cells themselves carry mutations with ageing. Paired white-cell control needed."
+  },
+  {
+   "id": "R3-12",
+   "title": "R3-12 \u00b7 Germline echo",
+   "kind": "synthetic",
+   "round": 3,
+   "category": "contrast",
+   "body": "Variant in tumour at 50% fraction, also in saliva. Claim: somatic target.",
+   "verdict": "Germline echo: ~50% in every tissue = inherited, not rogue-only. Matched normal kills it."
+  },
+  {
+   "id": "R3-13",
+   "title": "R3-13 \u00b7 Copy-number mirage",
+   "kind": "synthetic",
+   "round": 3,
+   "category": "contrast",
+   "body": "Gene amplified in bulk sample that is 30% tumour purity. Claim: every rogue cell amplified.",
+   "verdict": "Purity trap: bulk averages hide per-cell truth. Correct for purity/ploidy or measure single cells."
+  },
+  {
+   "id": "R3-14",
+   "title": "R3-14 \u00b7 Neighbourhood shield",
+   "kind": "synthetic",
+   "round": 3,
+   "category": "delivery",
+   "body": "Drug kills rogue cells in dish; stroma blocks it in tissue. Claim: ready for patients.",
+   "verdict": "Delivery trap: neighbourhood is part of the target. Measure reach in tissue, not dish."
+  },
+  {
+   "id": "R3-15",
+   "title": "R3-15 \u00b7 Sanctuary site",
+   "kind": "synthetic",
+   "round": 3,
+   "category": "delivery",
+   "body": "Blood and body clear; rogue cells persist behind blood-brain barrier.",
+   "verdict": "Sanctuary trap: observability and delivery must cover every compartment, or residual returns."
+  },
+  {
+   "id": "R3-16",
+   "title": "R3-16 \u00b7 Sleeping cell",
+   "kind": "synthetic",
+   "round": 3,
+   "category": "hidden",
+   "body": "Treatment kills dividing cells; dormant cells survive and wake years later.",
+   "verdict": "Hidden-cell trap: division-targeting misses sleepers. Dormancy state needs its own audit."
+  },
+  {
+   "id": "R3-17",
+   "title": "R3-17 \u00b7 State switch",
+   "kind": "synthetic",
+   "round": 3,
+   "category": "hidden",
+   "body": "Rogue cells switch lineage under pressure; original badge disappears.",
+   "verdict": "Plasticity trap: identity is a state, not a stamp. Track state transitions, not one marker."
+  },
+  {
+   "id": "R3-18",
+   "title": "R3-18 \u00b7 Resistance pre-exists",
+   "kind": "synthetic",
+   "round": 3,
+   "category": "hidden",
+   "body": "Resistant clone at 0.01% before treatment dominates after.",
+   "verdict": "Pre-existing resistance: deep baseline sequencing + combination design, not surprise."
+  },
+  {
+   "id": "R3-19",
+   "title": "R3-19 \u00b7 Ageing confound",
+   "kind": "synthetic",
+   "round": 3,
+   "category": "ageing",
+   "body": "Old tissue shows signal; young rogue tissue does not. Claim: cancer signal.",
+   "verdict": "Ageing confound: platform decline mimics rogue signal. Age-matched normal contrast required."
+  },
+  {
+   "id": "R3-20",
+   "title": "R3-20 \u00b7 Senescence double-edge",
+   "kind": "synthetic",
+   "round": 3,
+   "category": "ageing",
+   "body": "Removing zombie cells helps tissue; also removes a brake on rogue growth in one model.",
+   "verdict": "Double-edge trap: senescence is both alarm and brake. Context + timing decide."
+  },
+  {
+   "id": "R3-21",
+   "title": "R3-21 \u00b7 Clock reversal claim",
+   "kind": "synthetic",
+   "round": 3,
+   "category": "ageing",
+   "body": "Epigenetic clock moves younger after supplement; function unmeasured. Claim: ageing reversed.",
+   "verdict": "Surrogate clock trap: clock \u2260 healthspan. Demand function, frailty, disease endpoints."
+  },
+  {
+   "id": "R3-22",
+   "title": "R3-22 \u00b7 Cell-line celebrity",
+   "kind": "synthetic",
+   "round": 3,
+   "category": "model",
+   "body": "Works in one famous cell line, fails in 9 others. Claim: universal mechanism.",
+   "verdict": "Model trap: one line is one patient-like context. Panel + primary models before generalising."
+  },
+  {
+   "id": "R3-23",
+   "title": "R3-23 \u00b7 Mouse-to-human gap",
+   "kind": "synthetic",
+   "round": 3,
+   "category": "model",
+   "body": "Cures mice with human tumours and no immune system. Claim: immune therapy works.",
+   "verdict": "Model mismatch: no police in the model, police claim in the headline. Match model to claim."
+  },
+  {
+   "id": "R3-24",
+   "title": "R3-24 \u00b7 Dose fantasy",
+   "kind": "synthetic",
+   "round": 3,
+   "category": "safety",
+   "body": "Selective at 100x human-achievable dose. Claim: therapeutic window exists.",
+   "verdict": "Exposure trap: selectivity at impossible dose is no window. Anchor to achievable exposure."
+  },
+  {
+   "id": "R3-25",
+   "title": "R3-25 \u00b7 Ledger amnesia",
+   "kind": "synthetic",
+   "round": 3,
+   "category": "moat",
+   "body": "Team reports 3 successful predictions; 17 failed ones were never recorded.",
+   "verdict": "Ledger trap: unrecorded failures inflate skill. Pre-register + keep corrections \u2014 that is the moat."
+  },
+  {
+   "id": "R4-01",
+   "title": "R4-01 \u00b7 Lead-time illusion",
+   "kind": "synthetic",
+   "round": 4,
+   "category": "stats",
+   "body": "Screening finds cancer 2 years earlier; death date unchanged. Claim: survival improved 2 years.",
+   "verdict": "Lead-time bias: earlier clock start is not longer life. Compare mortality, not survival-from-diagnosis."
+  },
+  {
+   "id": "R4-02",
+   "title": "R4-02 \u00b7 Length bias",
+   "kind": "synthetic",
+   "round": 4,
+   "category": "stats",
+   "body": "Screen-detected cases are mostly slow-growing; claim screening cures aggressive cancer.",
+   "verdict": "Length bias: screening preferentially catches slow cases. Interval cancers tell the harder truth."
+  },
+  {
+   "id": "R4-03",
+   "title": "R4-03 \u00b7 Healthy-user effect",
+   "kind": "synthetic",
+   "round": 4,
+   "category": "stats",
+   "body": "Supplement users live longer; they also exercise, earn more, see doctors.",
+   "verdict": "Confounding by lifestyle/access. Randomise or adjust honestly; association is not the pill."
+  },
+  {
+   "id": "R4-04",
+   "title": "R4-04 \u00b7 Dose-response mirage",
+   "kind": "synthetic",
+   "round": 4,
+   "category": "stats",
+   "body": "More drug, more response \u2014 but sicker patients got lower doses.",
+   "verdict": "Confounding by indication can fake dose-response. Stratify by severity before celebrating."
+  },
+  {
+   "id": "R4-05",
+   "title": "R4-05 \u00b7 p-hacking garden",
+   "kind": "synthetic",
+   "round": 4,
+   "category": "stats",
+   "body": "20 outcomes tested, one p=0.04 reported as the primary.",
+   "verdict": "Multiplicity: pre-register one primary outcome; the other 19 are exploration, not proof."
+  },
+  {
+   "id": "R4-06",
+   "title": "R4-06 \u00b7 Reference genome bias",
+   "kind": "synthetic",
+   "round": 4,
+   "category": "contrast",
+   "body": "Variant caller tuned on one ancestry misses variants in another. Claim: signal absent.",
+   "verdict": "Reference bias: absence can be a tool artefact. Validate callers per ancestry and assay."
+  },
+  {
+   "id": "R4-07",
+   "title": "R4-07 \u00b7 Tumour purity dilution",
+   "kind": "synthetic",
+   "round": 4,
+   "category": "contrast",
+   "body": "Signal halves when purity halves. Claim: biology changed.",
+   "verdict": "Dilution arithmetic, not biology. Report purity-corrected values with denominators."
+  },
+  {
+   "id": "R4-08",
+   "title": "R4-08 \u00b7 Adjacent-normal field",
+   "kind": "synthetic",
+   "round": 4,
+   "category": "contrast",
+   "body": "Normal tissue beside tumour already carries early changes. Claim: clean contrast.",
+   "verdict": "Field effect: adjacent normal is not healthy normal. Use distant/healthy controls too."
+  },
+  {
+   "id": "R4-09",
+   "title": "R4-09 \u00b7 Badge copy number",
+   "kind": "synthetic",
+   "round": 4,
+   "category": "badge",
+   "body": "Badge displayed at 3 copies per cell. Claim: T cells will see it.",
+   "verdict": "Display threshold trap: few copies may be invisible. Quantify copies and killing together."
+  },
+  {
+   "id": "R4-10",
+   "title": "R4-10 \u00b7 T-cell exhaustion",
+   "kind": "synthetic",
+   "round": 4,
+   "category": "badge",
+   "body": "Badge and police both present; police are exhausted. Claim: recognition equals killing.",
+   "verdict": "Recognition is not function. Measure killing, exhaustion state and neighbourhood calming."
+  },
+  {
+   "id": "R4-11",
+   "title": "R4-11 \u00b7 Cross-reactive badge",
+   "kind": "synthetic",
+   "round": 4,
+   "category": "badge",
+   "body": "Vaccine badge resembles a heart protein fragment. Claim: rogue-only.",
+   "verdict": "Cross-reactivity can kill good tissue. Screen normal-tissue display before any claim."
+  },
+  {
+   "id": "R4-12",
+   "title": "R4-12 \u00b7 ctDNA flare",
+   "kind": "synthetic",
+   "round": 4,
+   "category": "blood",
+   "body": "ctDNA spikes right after treatment starts. Claim: treatment failing.",
+   "verdict": "Flare trap: dying cells shed pages. Timing curves, not single points, decide."
+  },
+  {
+   "id": "R4-13",
+   "title": "R4-13 \u00b7 Assay limit wording",
+   "kind": "synthetic",
+   "round": 4,
+   "category": "blood",
+   "body": "Test detects 0.01% in spiked samples. Claim: detects 1 rogue cell in body.",
+   "verdict": "Spiked-sample limit is not body limit. Molecules interrogated and shedding set the floor."
+  },
+  {
+   "id": "R4-14",
+   "title": "R4-14 \u00b7 Urine/stool compartment",
+   "kind": "synthetic",
+   "round": 4,
+   "category": "blood",
+   "body": "Blood negative, stool positive for gut lesion. Claim: blood rules it out.",
+   "verdict": "Compartment trap: each fluid audits a different neighbourhood. Match fluid to site."
+  },
+  {
+   "id": "R4-15",
+   "title": "R4-15 \u00b7 Protein corona",
+   "kind": "synthetic",
+   "round": 4,
+   "category": "delivery",
+   "body": "Nanoparticle targets rogue cells in buffer; blood proteins coat it in body.",
+   "verdict": "Corona trap: identity changes in blood. Test delivery in realistic fluid, then tissue."
+  },
+  {
+   "id": "R4-16",
+   "title": "R4-16 \u00b7 Efflux pump",
+   "kind": "synthetic",
+   "round": 4,
+   "category": "delivery",
+   "body": "Drug enters rogue cells, pumps throw it out. Claim: dose was adequate.",
+   "verdict": "Intracellular exposure is the dose. Measure inside-cell levels and pump escape."
+  },
+  {
+   "id": "R4-17",
+   "title": "R4-17 \u00b7 Metabolic escape",
+   "kind": "synthetic",
+   "round": 4,
+   "category": "hidden",
+   "body": "Block one fuel bridge; rogue cells switch fuel within weeks.",
+   "verdict": "Third-bridge trap: map escape routes before treatment, design combinations with controls."
+  },
+  {
+   "id": "R4-18",
+   "title": "R4-18 \u00b7 Immune-privileged niche",
+   "kind": "synthetic",
+   "round": 4,
+   "category": "hidden",
+   "body": "Residual cells hide where police rarely patrol. Claim: blood clearance equals cure.",
+   "verdict": "Niche trap: observability must cover privileged compartments or residual returns."
+  },
+  {
+   "id": "R4-19",
+   "title": "R4-19 \u00b7 Clock trained on disease",
+   "kind": "synthetic",
+   "round": 4,
+   "category": "ageing",
+   "body": "Age clock trained partly on sick people; claim it measures pure ageing.",
+   "verdict": "Label leakage: clock may read disease, not ageing. Audit training labels and function."
+  },
+  {
+   "id": "R4-20",
+   "title": "R4-20 \u00b7 Young-blood headline",
+   "kind": "synthetic",
+   "round": 4,
+   "category": "ageing",
+   "body": "Old mouse improves with young blood; claim human rejuvenation.",
+   "verdict": "Model + surrogate trap: mouse function is not human healthspan. Demand human endpoints."
+  },
+  {
+   "id": "R4-21",
+   "title": "R4-21 \u00b7 Organoid without police",
+   "kind": "synthetic",
+   "round": 4,
+   "category": "model",
+   "body": "Organoid responds; no immune, vessels or stroma present. Claim: patient response.",
+   "verdict": "Missing-neighbourhood model. Add components or shrink the claim to the model."
+  },
+  {
+   "id": "R4-22",
+   "title": "R4-22 \u00b7 Batch-passage drift",
+   "kind": "synthetic",
+   "round": 4,
+   "category": "model",
+   "body": "Cell line at passage 40 behaves unlike passage 5. Claim: same model.",
+   "verdict": "Drift trap: passage, mycoplasma and identity checks belong in every protocol."
+  },
+  {
+   "id": "R4-23",
+   "title": "R4-23 \u00b7 Off-target editing",
+   "kind": "synthetic",
+   "round": 4,
+   "category": "safety",
+   "body": "Editor fixes target page, also cuts similar pages elsewhere. Claim: precise.",
+   "verdict": "Off-target audit genome-wide, in relevant cells, at therapeutic dose \u2014 or no precision claim."
+  },
+  {
+   "id": "R4-24",
+   "title": "R4-24 \u00b7 Consent laundering",
+   "kind": "synthetic",
+   "round": 4,
+   "category": "safety",
+   "body": "Public dataset reused for commercial product; original consent was research-only.",
+   "verdict": "Consent/licence trap: public does not mean any use. Provenance and terms travel with data."
+  },
+  {
+   "id": "R4-25",
+   "title": "R4-25 \u00b7 Calibration theatre",
+   "kind": "synthetic",
+   "round": 4,
+   "category": "moat",
+   "body": "Reviewers agree because they saw each other scores first. Claim: calibrated.",
+   "verdict": "Anchoring trap: blind independent verdicts first, then reveal and measure agreement."
+  },
+  {
+   "id": "R5-01",
+   "title": "R5-01 \u00b7 Marginals are not co-deletion",
+   "kind": "synthetic",
+   "round": 5,
+   "category": "contrast",
+   "body": "MTAP deleted in 9% and CDKN2A in 13% of pooled samples. Claim: they are co-deleted in 9%.",
+   "verdict": "Marginal frequencies do not give the joint count: overlap can range from max(0,a+b-N) to min(a,b). Claim co-deletion only from sample-level joint data, with denominators shown."
+  },
+  {
+   "id": "R5-02",
+   "title": "R5-02 \u00b7 Ecological correlation",
+   "kind": "synthetic",
+   "round": 5,
+   "category": "stats",
+   "body": "Cancers with more MTAP deletion also have more CDKN2A deletion. Claim: same cells carry both.",
+   "verdict": "Ecological fallacy: cancer-level correlation is not cell-level co-occurrence. Neighbouring genes, purity and cancer mix can drive both. Measure joint status per sample, then per cell."
+  },
+  {
+   "id": "R5-03",
+   "title": "R5-03 \u00b7 Simpson reversal",
+   "kind": "synthetic",
+   "round": 5,
+   "category": "stats",
+   "body": "Treatment wins overall, but loses inside every cancer subtype. Claim: overall win is the truth.",
+   "verdict": "Simpson paradox: unequal subtype mix can reverse the pooled result. Pre-specify the unit of decision, stratify by subtype, and report both pooled and within-group effects."
+  },
+  {
+   "id": "R5-04",
+   "title": "R5-04 \u00b7 Immortal time",
+   "kind": "synthetic",
+   "round": 5,
+   "category": "stats",
+   "body": "Patients who received cycle 2 lived longer than those who did not. Claim: cycle 2 prolongs life.",
+   "verdict": "Immortal-time bias: receiving cycle 2 requires surviving to cycle 2. Align time zero, use landmark or time-dependent analysis, or the comparison is rigged by survival itself."
+  },
+  {
+   "id": "R5-05",
+   "title": "R5-05 \u00b7 Collider conditioning",
+   "kind": "synthetic",
+   "round": 5,
+   "category": "stats",
+   "body": "Among hospitalised patients, two independent risks look negatively linked. Claim: one protects against the other.",
+   "verdict": "Collider bias: conditioning on a common consequence (hospitalisation) invents associations. Draw the causal graph before adjusting; not every available variable belongs in the model."
+  },
+  {
+   "id": "R5-06",
+   "title": "R5-06 \u00b7 Regression to the mean",
+   "kind": "synthetic",
+   "round": 5,
+   "category": "stats",
+   "body": "Worst biomarker group improves most after a supplement. Claim: supplement works best there.",
+   "verdict": "Extreme first measurements drift toward average on repeat, treatment or not. Use a control arm and repeat baselines before crediting any intervention with the rebound."
+  },
+  {
+   "id": "R5-07",
+   "title": "R5-07 \u00b7 Survivorship filter",
+   "kind": "synthetic",
+   "round": 5,
+   "category": "model",
+   "body": "Surviving cell clones all share a marker. Claim: marker causes resistance.",
+   "verdict": "Survivorship bias: dead clones are unmeasured, so the marker may mark survival, cause it, or follow it. Track clones before selection and test the marker by perturbation."
+  },
+  {
+   "id": "R5-08",
+   "title": "R5-08 \u00b7 Clinic base rate",
+   "kind": "synthetic",
+   "round": 5,
+   "category": "blood",
+   "body": "A blood test is 99% specific in healthy donors. Claim: a positive in clinic means cancer.",
+   "verdict": "Base-rate trap: predictive value depends on prevalence in the tested population, not donor specificity alone. Report PPV at clinic prevalence with the full denominator of positives."
+  },
+  {
+   "id": "R5-09",
+   "title": "R5-09 \u00b7 Verification bias",
+   "kind": "synthetic",
+   "round": 5,
+   "category": "blood",
+   "body": "Only test-positive patients got biopsy confirmation; accuracy looks superb. Claim: validated.",
+   "verdict": "Verification bias: negatives were never checked, so false negatives are invisible. Confirm a representative sample of negatives or correct statistically before quoting sensitivity."
+  },
+  {
+   "id": "R5-10",
+   "title": "R5-10 \u00b7 Spectrum bias",
+   "kind": "synthetic",
+   "round": 5,
+   "category": "blood",
+   "body": "Test separates advanced cancer from young healthy controls. Claim: early-detection ready.",
+   "verdict": "Spectrum bias: easy extremes flatter accuracy. Validate on the intended-use spectrum: early stage, benign disease, older and comorbid controls, consecutive enrolment."
+  },
+  {
+   "id": "R5-11",
+   "title": "R5-11 \u00b7 Signature overfit",
+   "kind": "synthetic",
+   "round": 5,
+   "category": "model",
+   "body": "A 500-gene signature predicts response perfectly in 60 patients. Claim: ready to stratify.",
+   "verdict": "Overfitting: features dwarf samples, so the model memorises noise. Lock the signature, validate externally, and report calibration, not only separation in training data."
+  },
+  {
+   "id": "R5-12",
+   "title": "R5-12 \u00b7 Patient leakage",
+   "kind": "synthetic",
+   "round": 5,
+   "category": "model",
+   "body": "Scans from the same patient sit in train and test sets. Claim: 95% accuracy.",
+   "verdict": "Data leakage: the model recognises patients, not disease. Split by patient (and site/time), audit duplicates, and re-report performance on truly unseen people."
+  },
+  {
+   "id": "R5-13",
+   "title": "R5-13 \u00b7 Site effect",
+   "kind": "synthetic",
+   "round": 5,
+   "category": "model",
+   "body": "Model trained at hospital A fails at hospital B. Claim: biology differs.",
+   "verdict": "Site/batch effect: scanners, protocols and case mix differ. Harmonise, validate per site, and show performance by site before blaming biology or deploying wider."
+  },
+  {
+   "id": "R5-14",
+   "title": "R5-14 \u00b7 Label noise ceiling",
+   "kind": "synthetic",
+   "round": 5,
+   "category": "model",
+   "body": "Reference labels are wrong 15% of the time; model agrees 90%. Claim: model beats experts.",
+   "verdict": "Noisy-label trap: agreement with a flawed key is not truth. Adjudicate labels blind, estimate label error, and judge against outcomes, not only the noisy key."
+  },
+  {
+   "id": "R5-15",
+   "title": "R5-15 \u00b7 AUC without calibration",
+   "kind": "synthetic",
+   "round": 5,
+   "category": "stats",
+   "body": "Risk model AUC 0.90, but predicted 10% groups actually have 30% events. Claim: clinically ready.",
+   "verdict": "Discrimination is not calibration. Decisions need honest absolute risk: show calibration curves, recalibrate per population, and test net benefit at the action threshold."
+  },
+  {
+   "id": "R5-16",
+   "title": "R5-16 \u00b7 Threshold harm",
+   "kind": "synthetic",
+   "round": 5,
+   "category": "safety",
+   "body": "Lowering the alert threshold catches 2 more cancers and 400 more false alarms. Claim: strictly better.",
+   "verdict": "Threshold trade-off: sensitivity bought with false alarms causes biopsies, anxiety and cost. Choose thresholds by net benefit and harm accounting, not sensitivity alone."
+  },
+  {
+   "id": "R5-17",
+   "title": "R5-17 \u00b7 Competing risks",
+   "kind": "synthetic",
+   "round": 5,
+   "category": "stats",
+   "body": "Cancer deaths fall while heart deaths rise in an ageing cohort. Claim: treatment harms the heart.",
+   "verdict": "Competing-risks trap: people spared one cause remain at risk of others. Report cause-specific and overall mortality together with cumulative incidence, not one slice alone."
+  },
+  {
+   "id": "R5-18",
+   "title": "R5-18 \u00b7 Informative censoring",
+   "kind": "synthetic",
+   "round": 5,
+   "category": "stats",
+   "body": "Sickest patients drop out of the trial early. Claim: completers prove benefit.",
+   "verdict": "Informative censoring: dropout linked to outcome biases completer analysis. Track reasons, use intention-to-treat, and sensitivity-test worst-case missing outcomes."
+  },
+  {
+   "id": "R5-19",
+   "title": "R5-19 \u00b7 Missing not at random",
+   "kind": "synthetic",
+   "round": 5,
+   "category": "stats",
+   "body": "Missing biomarker values are imputed as average. Claim: dataset complete.",
+   "verdict": "Missingness can carry the signal: sicker patients miss tests. Report missingness by group, model its mechanism, and show results with and without imputation."
+  },
+  {
+   "id": "R5-20",
+   "title": "R5-20 \u00b7 Interim peeking",
+   "kind": "synthetic",
+   "round": 5,
+   "category": "stats",
+   "body": "Trial checked monthly until p crossed 0.05, then stopped. Claim: significant.",
+   "verdict": "Multiple-looks inflation: repeated peeking manufactures significance. Pre-specify interim analyses with alpha spending, or treat the result as exploratory only."
+  },
+  {
+   "id": "R5-21",
+   "title": "R5-21 \u00b7 Subgroup fishing",
+   "kind": "synthetic",
+   "round": 5,
+   "category": "stats",
+   "body": "Overall null, but left-handed patients under 50 benefit. Claim: targeted breakthrough.",
+   "verdict": "Subgroup multiplicity: enough slices guarantee a winner. Require pre-specification, interaction tests and replication before any subgroup claim guides treatment."
+  },
+  {
+   "id": "R5-22",
+   "title": "R5-22 \u00b7 Surrogate paradox",
+   "kind": "synthetic",
+   "round": 5,
+   "category": "ageing",
+   "body": "Drug improves the ageing biomarker but worsens function. Claim: rejuvenation with side effects.",
+   "verdict": "Surrogate paradox: the marker is not the outcome and can move opposite to health. Function, events and harm decide; biomarkers only support, never substitute."
+  },
+  {
+   "id": "R5-23",
+   "title": "R5-23 \u00b7 Transportability gap",
+   "kind": "synthetic",
+   "round": 5,
+   "category": "contrast",
+   "body": "Signal validated in one ancestry, age band and assay. Claim: universal audit.",
+   "verdict": "Transportability trap: performance travels poorly across populations and assays. Re-validate contrast, thresholds and calibration in each intended setting before generalising."
+  },
+  {
+   "id": "R5-24",
+   "title": "R5-24 \u00b7 Fairness slice",
+   "kind": "synthetic",
+   "round": 5,
+   "category": "safety",
+   "body": "Overall accuracy 92%, but 71% in one ancestry group. Claim: fair because overall is high.",
+   "verdict": "Aggregate accuracy hides subgroup harm. Report performance, calibration and false-alarm burden per relevant group, and gate deployment on worst-group performance."
+  },
+  {
+   "id": "R5-25",
+   "title": "R5-25 \u00b7 Ledger gaming",
+   "kind": "synthetic",
+   "round": 5,
+   "category": "moat",
+   "body": "Team registers 100 vague predictions, publicises the 3 that hit. Claim: proven foresight.",
+   "verdict": "Prediction-registry gaming: vague, uncounted misses fake a track record. Pre-register precise falsifiable predictions, timestamp them, and score every one, hits and misses."
+  }
+ ],
+ "caveats": [
+  "Synthetic cases are teaching traps, not clinical evidence.",
+  "Real-aggregate cases use pooled pan-cancer frequencies: orientation only, proving neither selectivity, safety, delivery nor benefit.",
+  "A verdict is an audit prompt, not a diagnosis or treatment claim."
+ ],
+ "counts": {
+  "total": 100,
+  "round1": 10,
+  "round2": 15,
+  "round3": 25,
+  "round4": 25,
+  "round5": 25,
+  "synthetic": 95,
+  "realAggregate": 5
+ },
+ "dataVersion": "benchmark-v4-100-traps",
+ "kind": "benchmark",
+ "provenance": {
+  "deployment": "local-only; not deployed",
+  "evidenceSnapshot": "../data/evidence-snapshot.json",
+  "round1Source": "website/lab/app.js",
+  "round2Source": "website/lab/core.js",
+  "updatedAt": "2026-12-28",
+  "round3Source": "website/lab/expand.js",
+  "round4Source": "website/lab/loop5.js",
+  "round5Source": "website/lab/loop6.js"
+ },
+ "schemaVersion": "1.0",
+ "source": "Round 1 extracted from website/lab/app.js CASES() (aggregate values rendered from data/evidence-snapshot.json); round 2 extracted from website/lab/core.js arena CASES."
+}

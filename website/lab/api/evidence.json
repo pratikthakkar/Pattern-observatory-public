@@ -1,1 +1,166 @@
-{"apiVersion":"v1","caveats":["Aggregate counts only; no sample-level or patient data.","Pan-cancer pooling is orientation only and proves neither selectivity, safety, delivery nor benefit.","Research/education only. No diagnosis, treatment or patient-specific advice."],"cnaSamples":10712,"derivedFrom":"../data/evidence-snapshot.json","failures":[],"genes":[{"amplificationPct":0.33,"amplificationSamples":35,"cnaProfiledSamples":10712,"deepDeletionPct":9.13,"deepDeletionSamples":978,"entrezGeneId":4507,"mutatedSamplesNonSilent":44,"mutationFrequencyPct":0.42,"sequencedSamples":10443,"symbol":"MTAP"},{"amplificationPct":0.31,"amplificationSamples":33,"cnaProfiledSamples":10712,"deepDeletionPct":13.03,"deepDeletionSamples":1396,"entrezGeneId":1029,"mutatedSamplesNonSilent":399,"mutationFrequencyPct":3.82,"sequencedSamples":10443,"symbol":"CDKN2A"},{"amplificationPct":0.32,"amplificationSamples":34,"cnaProfiledSamples":10712,"deepDeletionPct":12.56,"deepDeletionSamples":1345,"entrezGeneId":1030,"mutatedSamplesNonSilent":17,"mutationFrequencyPct":0.16,"sequencedSamples":10443,"symbol":"CDKN2B"},{"amplificationPct":0.23,"amplificationSamples":25,"cnaProfiledSamples":10712,"deepDeletionPct":0.72,"deepDeletionSamples":77,"entrezGeneId":8314,"mutatedSamplesNonSilent":241,"mutationFrequencyPct":2.31,"sequencedSamples":10443,"symbol":"BAP1"},{"amplificationPct":0.06,"amplificationSamples":6,"cnaProfiledSamples":10712,"deepDeletionPct":0.72,"deepDeletionSamples":77,"entrezGeneId":5921,"mutatedSamplesNonSilent":253,"mutationFrequencyPct":2.42,"sequencedSamples":10443,"symbol":"RASA1"},{"amplificationPct":0.33,"amplificationSamples":35,"cnaProfiledSamples":10712,"deepDeletionPct":0.53,"deepDeletionSamples":57,"entrezGeneId":9113,"mutatedSamplesNonSilent":208,"mutationFrequencyPct":1.99,"sequencedSamples":10443,"symbol":"LATS1"},{"amplificationPct":0.58,"amplificationSamples":62,"cnaProfiledSamples":10712,"deepDeletionPct":0.51,"deepDeletionSamples":55,"entrezGeneId":26524,"mutatedSamplesNonSilent":170,"mutationFrequencyPct":1.63,"sequencedSamples":10443,"symbol":"LATS2"},{"amplificationPct":0.15,"amplificationSamples":16,"cnaProfiledSamples":10712,"deepDeletionPct":1.17,"deepDeletionSamples":125,"entrezGeneId":7157,"mutatedSamplesNonSilent":3839,"mutationFrequencyPct":36.76,"sequencedSamples":10443,"symbol":"TP53"},{"amplificationPct":2.47,"amplificationSamples":265,"cnaProfiledSamples":10712,"deepDeletionPct":0.09,"deepDeletionSamples":10,"entrezGeneId":3845,"mutatedSamplesNonSilent":763,"mutationFrequencyPct":7.31,"sequencedSamples":10443,"symbol":"KRAS"},{"amplificationPct":4.89,"amplificationSamples":524,"cnaProfiledSamples":10712,"deepDeletionPct":0.12,"deepDeletionSamples":13,"entrezGeneId":1956,"mutatedSamplesNonSilent":396,"mutationFrequencyPct":3.79,"sequencedSamples":10443,"symbol":"EGFR"}],"kind":"evidence","retrievedAt":"2026-12-27T15:12:39.395872+00:00","sequencedSamples":10443,"snapshot":"Pattern Observatory Audit Lab — aggregate public data snapshot v0","source":{"apiBase":"https://www.cbioportal.org/api","definitions":{"amplificationPct":"samples with GISTIC discrete CNA value +2 (amplification) / CNA-profiled samples","caveat":"Pan-cancer pooling mixes cancer types with very different biology; frequencies are orientation, not a clinical or per-cancer claim. Denominators differ by assay.","deepDeletionPct":"samples with GISTIC discrete CNA value -2 (deep/homozygous deletion) / CNA-profiled samples","mutationFrequencyPct":"samples with >=1 non-silent mutation in gene / sequenced samples summed across studies"},"licenceNote":"TCGA data via cBioPortal are public research data; check cBioPortal/TCGA data-use terms before redistribution. This snapshot stores aggregate counts only, no sample-level records.","name":"cBioPortal public API — TCGA PanCancer Atlas 2018 per-cancer studies","portalUrl":"https://www.cbioportal.org/","studiesUrl":"https://www.cbioportal.org/api/studies?keyword=PanCancer"},"studyCount":32,"totalSamples":10967}
+{
+ "apiVersion": "v1",
+ "caveats": [
+  "Aggregate counts only; no sample-level or patient data.",
+  "Pan-cancer pooling is orientation only and proves neither selectivity, safety, delivery nor benefit.",
+  "Research/education only. No diagnosis, treatment or patient-specific advice."
+ ],
+ "cnaSamples": 10712,
+ "dataVersion": "snapshot-v0",
+ "derivedFrom": "../data/evidence-snapshot.json",
+ "failures": [],
+ "genes": [
+  {
+   "amplificationPct": 0.33,
+   "amplificationSamples": 35,
+   "cnaProfiledSamples": 10712,
+   "deepDeletionPct": 9.13,
+   "deepDeletionSamples": 978,
+   "entrezGeneId": 4507,
+   "mutatedSamplesNonSilent": 44,
+   "mutationFrequencyPct": 0.42,
+   "sequencedSamples": 10443,
+   "symbol": "MTAP"
+  },
+  {
+   "amplificationPct": 0.31,
+   "amplificationSamples": 33,
+   "cnaProfiledSamples": 10712,
+   "deepDeletionPct": 13.03,
+   "deepDeletionSamples": 1396,
+   "entrezGeneId": 1029,
+   "mutatedSamplesNonSilent": 399,
+   "mutationFrequencyPct": 3.82,
+   "sequencedSamples": 10443,
+   "symbol": "CDKN2A"
+  },
+  {
+   "amplificationPct": 0.32,
+   "amplificationSamples": 34,
+   "cnaProfiledSamples": 10712,
+   "deepDeletionPct": 12.56,
+   "deepDeletionSamples": 1345,
+   "entrezGeneId": 1030,
+   "mutatedSamplesNonSilent": 17,
+   "mutationFrequencyPct": 0.16,
+   "sequencedSamples": 10443,
+   "symbol": "CDKN2B"
+  },
+  {
+   "amplificationPct": 0.23,
+   "amplificationSamples": 25,
+   "cnaProfiledSamples": 10712,
+   "deepDeletionPct": 0.72,
+   "deepDeletionSamples": 77,
+   "entrezGeneId": 8314,
+   "mutatedSamplesNonSilent": 241,
+   "mutationFrequencyPct": 2.31,
+   "sequencedSamples": 10443,
+   "symbol": "BAP1"
+  },
+  {
+   "amplificationPct": 0.06,
+   "amplificationSamples": 6,
+   "cnaProfiledSamples": 10712,
+   "deepDeletionPct": 0.72,
+   "deepDeletionSamples": 77,
+   "entrezGeneId": 5921,
+   "mutatedSamplesNonSilent": 253,
+   "mutationFrequencyPct": 2.42,
+   "sequencedSamples": 10443,
+   "symbol": "RASA1"
+  },
+  {
+   "amplificationPct": 0.33,
+   "amplificationSamples": 35,
+   "cnaProfiledSamples": 10712,
+   "deepDeletionPct": 0.53,
+   "deepDeletionSamples": 57,
+   "entrezGeneId": 9113,
+   "mutatedSamplesNonSilent": 208,
+   "mutationFrequencyPct": 1.99,
+   "sequencedSamples": 10443,
+   "symbol": "LATS1"
+  },
+  {
+   "amplificationPct": 0.58,
+   "amplificationSamples": 62,
+   "cnaProfiledSamples": 10712,
+   "deepDeletionPct": 0.51,
+   "deepDeletionSamples": 55,
+   "entrezGeneId": 26524,
+   "mutatedSamplesNonSilent": 170,
+   "mutationFrequencyPct": 1.63,
+   "sequencedSamples": 10443,
+   "symbol": "LATS2"
+  },
+  {
+   "amplificationPct": 0.15,
+   "amplificationSamples": 16,
+   "cnaProfiledSamples": 10712,
+   "deepDeletionPct": 1.17,
+   "deepDeletionSamples": 125,
+   "entrezGeneId": 7157,
+   "mutatedSamplesNonSilent": 3839,
+   "mutationFrequencyPct": 36.76,
+   "sequencedSamples": 10443,
+   "symbol": "TP53"
+  },
+  {
+   "amplificationPct": 2.47,
+   "amplificationSamples": 265,
+   "cnaProfiledSamples": 10712,
+   "deepDeletionPct": 0.09,
+   "deepDeletionSamples": 10,
+   "entrezGeneId": 3845,
+   "mutatedSamplesNonSilent": 763,
+   "mutationFrequencyPct": 7.31,
+   "sequencedSamples": 10443,
+   "symbol": "KRAS"
+  },
+  {
+   "amplificationPct": 4.89,
+   "amplificationSamples": 524,
+   "cnaProfiledSamples": 10712,
+   "deepDeletionPct": 0.12,
+   "deepDeletionSamples": 13,
+   "entrezGeneId": 1956,
+   "mutatedSamplesNonSilent": 396,
+   "mutationFrequencyPct": 3.79,
+   "sequencedSamples": 10443,
+   "symbol": "EGFR"
+  }
+ ],
+ "kind": "evidence",
+ "provenance": {
+  "aggregateOnly": true,
+  "apiBase": "https://www.cbioportal.org/api",
+  "deployment": "local-only; not deployed",
+  "derivedFrom": "../data/evidence-snapshot.json",
+  "licenceNote": "TCGA data via cBioPortal are public research data; check cBioPortal/TCGA data-use terms before redistribution. This snapshot stores aggregate counts only, no sample-level records.",
+  "portalUrl": "https://www.cbioportal.org/",
+  "retrievedAt": "2026-12-27T15:12:39.395872+00:00",
+  "sourceName": "cBioPortal public API — TCGA PanCancer Atlas 2018 per-cancer studies",
+  "studyCount": 32,
+  "totalSamples": 10967
+ },
+ "retrievedAt": "2026-12-27T15:12:39.395872+00:00",
+ "schemaVersion": "1.0",
+ "sequencedSamples": 10443,
+ "snapshot": "Pattern Observatory Audit Lab — aggregate public data snapshot v0",
+ "source": {
+  "apiBase": "https://www.cbioportal.org/api",
+  "definitions": {
+   "amplificationPct": "samples with GISTIC discrete CNA value +2 (amplification) / CNA-profiled samples",
+   "caveat": "Pan-cancer pooling mixes cancer types with very different biology; frequencies are orientation, not a clinical or per-cancer claim. Denominators differ by assay.",
+   "deepDeletionPct": "samples with GISTIC discrete CNA value -2 (deep/homozygous deletion) / CNA-profiled samples",
+   "mutationFrequencyPct": "samples with >=1 non-silent mutation in gene / sequenced samples summed across studies"
+  },
+  "licenceNote": "TCGA data via cBioPortal are public research data; check cBioPortal/TCGA data-use terms before redistribution. This snapshot stores aggregate counts only, no sample-level records.",
+  "name": "cBioPortal public API — TCGA PanCancer Atlas 2018 per-cancer studies",
+  "portalUrl": "https://www.cbioportal.org/",
+  "studiesUrl": "https://www.cbioportal.org/api/studies?keyword=PanCancer"
+ },
+ "studyCount": 32,
+ "totalSamples": 10967
+}

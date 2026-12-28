@@ -2,24 +2,24 @@
 (function(){
  const host=document.querySelector("#mod-moat"); if(!host)return;
  const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
- const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},set(k,v){localStorage.setItem(k,JSON.stringify(v))}};
+ const store={get(k,d){try{const v=JSON.parse(localStorage.getItem(k));if(v==null)return d;if(Array.isArray(d))return Array.isArray(v)?v:d;if(d&&typeof d==="object")return(v&&typeof v==="object"&&!Array.isArray(v))?v:d;return v}catch{return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
  async function fingerprint(text){
   try{const buf=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(text));
    return [...new Uint8Array(buf)].map(b=>b.toString(16).padStart(2,"0")).join("").slice(0,32);}
   catch{let h=5381;for(const c of text)h=((h<<5)+h+c.charCodeAt(0))>>>0;return "fnv-"+h.toString(16);}
  }
- let preds=store.get("po_predictions",[]);
+ let preds=store.get("po_predictions",[]).filter(p=>p&&typeof p==="object").map(p=>({hypothesis:String(p.hypothesis||""),outcome:String(p.outcome||""),falsification:String(p.falsification||""),resolveBy:String(p.resolveBy||""),createdAt:String(p.createdAt||""),verdict:String(p.verdict||"OPEN"),fingerprint:String(p.fingerprint||""),history:Array.isArray(p.history)?p.history.filter(h=>h&&typeof h==="object").map(h=>({at:String(h.at||""),note:String(h.note||"")})):[]}));
  const bench=store.get("po_bench",{}), arena2=store.get("po_arena2",{});
- const bScore=Object.values(bench).reduce((a,b)=>a+b,0), aScore=Object.values(arena2).reduce((a,b)=>a+b,0);
+ const numSum=o=>Object.values(o&&typeof o==="object"?o:{}).reduce((a,b)=>a+(b===1?1:0),0); const bScore=numSum(bench), aScore=numSum(arena2);
  const ledger=store.get("po_ledger",[]), course=store.get("po_course_progress",store.get("po-course",{}));
- const courseDone=Array.isArray(course)?course.length:Object.values(course||{}).filter(Boolean).length;
- const points=bScore*10+aScore*10+preds.length*25+ledger.length*15+courseDone*5;
+ const courseDone=Array.isArray(course)?course.length:(course&&typeof course==="object"?Object.values(course).filter(Boolean).length:0);
+ const calcPoints=()=>bScore*10+aScore*10+preds.length*25+ledger.length*15+courseDone*5; let points=calcPoints();
  const S=window.EVIDENCE_SNAPSHOT;
  host.innerHTML=`
  <div class="stats">
-  <div class="stat"><b>${points}</b><span>reputation points (local)</span></div>
+  <div class="stat"><b id="moatPoints">${points}</b><span>reputation points (local)</span></div>
   <div class="stat"><b>${bScore+aScore}</b><span>benchmark cases correct</span></div>
-  <div class="stat"><b>${preds.length}</b><span>predictions registered</span></div>
+  <div class="stat"><b id="moatPredCount">${preds.length}</b><span>predictions registered</span></div>
   <div class="stat"><b>${ledger.length}</b><span>ledger entries</span></div>
   <div class="stat"><b>v1</b><span>dataset snapshot ${S?esc(String(S.retrievedAt).slice(0,10)):""}</span></div>
  </div>
@@ -33,11 +33,11 @@
   <div class="wide row wrap"><button class="btn gold">Register prediction</button><span class="note" id="predMsg" aria-live="polite"></span></div>
  </form><div id="predList" class="grid"></div></div>
  <div class="panel"><h3>Benchmark leaderboard (local)</h3>
- <p>Round 1: <b>${bScore}</b> correct · Round 2: <b>${aScore}</b> correct · Reputation: <b>${points} pts</b> <span class="note">(10/case, 25/prediction, 15/ledger entry, 5/lesson — local only, no public ranking yet)</span></p>
+ <p>Round 1: <b>${bScore}</b> correct · Round 2: <b>${aScore}</b> correct · Reputation: <b id="moatPoints2">${points} pts</b> <span class="note">(10/case, 25/prediction, 15/ledger entry, 5/lesson — local only, no public ranking yet)</span></p>
  <div class="progress" role="progressbar" aria-valuenow="${Math.min(100,points/5)}" aria-valuemin="0" aria-valuemax="100"><i style="width:${Math.min(100,points/5)}%"></i></div>
  <p class="note">Moat seed: public audit record + predictions + corrections accumulate. Competitors can copy features; they cannot copy a years-long honest record.</p>
  <div class="row wrap"><button class="btn ghost" id="shareCard">Download shareable audit card</button><button class="btn ghost" id="exportMoat">Export moat record JSON</button></div></div>`;
- function render(){
+ function render(){ points=calcPoints(); const mp=document.querySelector("#moatPoints"),mp2=document.querySelector("#moatPoints2"),mc=document.querySelector("#moatPredCount"); if(mp)mp.textContent=points; if(mp2)mp2.textContent=points+" pts"; if(mc)mc.textContent=preds.length;
   document.querySelector("#predList").innerHTML=preds.map((p,i)=>`<article class="card"><span class="tag ${p.verdict==="SUPPORTED"?"real":p.verdict==="REFUTED"?"syn":"next"}">${esc(p.verdict||"OPEN")}</span>
    <h3>${esc(p.hypothesis)}</h3><p><b>Predicted:</b> ${esc(p.outcome)}<br><b>Falsified if:</b> ${esc(p.falsification)}</p>
    <p class="note">${esc(p.createdAt)}${p.resolveBy?" · resolve by "+esc(p.resolveBy):""}<br>⛓ fingerprint <code>${esc(p.fingerprint)}</code></p>
@@ -47,6 +47,7 @@
  }
  document.querySelector("#predForm").addEventListener("submit",async e=>{
   e.preventDefault();
+  if(!predHyp.value.trim()||!predOut.value.trim()||!predFals.value.trim()){document.querySelector("#predMsg").textContent="Fill hypothesis, predicted outcome and falsification — spaces alone do not count.";return;}
   const p={hypothesis:predHyp.value.trim(),outcome:predOut.value.trim(),falsification:predFals.value.trim(),resolveBy:predDate.value,createdAt:new Date().toISOString(),verdict:"OPEN",history:[]};
   p.fingerprint=await fingerprint(JSON.stringify(p));
   preds.unshift(p);store.set("po_predictions",preds);render();

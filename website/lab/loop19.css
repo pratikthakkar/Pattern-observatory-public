@@ -1,0 +1,3 @@
+/* loop19: reuse expand-block */
+#instrument19 input,#screenharm19 input,#excess19 input{max-width:220px}
+#excess19 textarea{width:100%;max-width:420px}

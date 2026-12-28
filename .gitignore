@@ -1,7 +1,8 @@
-*.mp4
+
 *.mov
+*.mp4
+.DS_Store
 .env
 .env.*
-.DS_Store
-
+.venv/
 website/qa/

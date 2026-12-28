@@ -1,4 +1,4 @@
-/* Pattern Observatory Audit Lab v1 — modules 6-8 (features-b) */
+/*fb*/
 .fb{max-width:100%;overflow-x:hidden}
 .fb *{box-sizing:border-box;min-width:0}
 .fb h2{margin:.2em 0 .35em}.fb h3{overflow-wrap:anywhere}
@@ -47,3 +47,5 @@
 .fb .fb-two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
 @media(max-width:820px){.fb .fb-two{grid-template-columns:1fr}.fb .fb-actions .btn{flex:1 1 100%}.fb .fb-score{font-size:2rem}}
 @media(prefers-reduced-motion:reduce){.fb .fb-bar>i{transition:none}}
+
+.fb>h3{font-size:clamp(1.4rem,3vw,2rem);margin:.2em 0 .35em}

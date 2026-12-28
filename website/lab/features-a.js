@@ -1,10 +1,10 @@
-/* Pattern Observatory Audit Lab v1 — features-a
+/*Audit Lab features-a
    Modules: 1 Paper Audit Engine (#mod-paper), 4 Experiment Designer (#mod-experiment),
    10 Diagnostics Research Copilot (#mod-diagnostics).
    Client-side only. Transparent keyword rules — no AI verdict, no experts, no payments,
    no diagnosis/treatment/patient advice. localStorage only, except: if the host page sets
    window.PO_API_BASE, records are also POSTed there with graceful static fallback.
-   Every input has a stable id so central autosave can persist/restore values. */
+   Every inp*/
 (function () {
   "use strict";
 
@@ -22,7 +22,7 @@
     setTimeout(function () { URL.revokeObjectURL(a.href); }, 2000);
   };
   var store = PO.store || {
-    get: function (k, d) { try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
+    get: function (k, d) { try { var v = localStorage.getItem(k); if (!v) return d; var p = JSON.parse(v); if (Array.isArray(d)) return Array.isArray(p) ? p : d; if (d && typeof d === "object") return (p && typeof p === "object" && !Array.isArray(p)) ? p : d; return p; } catch (e) { return d; } },
     set: function (k, v) { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (e) { return false; } }
   };
   if (typeof window !== "undefined" && !window.PO) window.PO = { esc: esc, download: download, store: store };
@@ -139,7 +139,7 @@
     var list = store.get("po-ledger-v1", []);
     if (!Array.isArray(list)) list = [];
     list.unshift(entry);
-    store.set("po-ledger-v1", list);
+    store.set("po-ledger-v1", list); try { document.dispatchEvent(new CustomEvent("po-module-saved")); } catch (e) {}
     // Some store implementations return undefined: verify by reading back.
     var back = store.get("po-ledger-v1", []);
     return Array.isArray(back) && back.some(function (e) { return e && e.id === entry.id; });
@@ -299,7 +299,7 @@
         '<div class="fa-row"><button type="button" class="fa-btn fa-ghost" id="pa-download">Download audit card (.md)</button>' +
         '<button type="button" class="fa-btn fa-ghost" id="pa-save">Save to ledger</button></div>' +
         '<div class="fa-msg" id="pa-save-msg" role="status" aria-live="polite"></div>' +
-        nextStep("#mod-experiment", "Design an experiment to test this claim →");
+        nextStep("#experiment", "Design an experiment to test this claim →");
       msg("pa-msg", "Audit complete: " + a.score + "/100 readiness, " + a.flags.length + " red flag(s). Save or download the card below.", "ok");
       $("pa-download").addEventListener("click", function () { download("paper-audit-" + slug(title) + ".md", lastMd, "text/markdown"); });
       $("pa-save").addEventListener("click", function () {
@@ -424,7 +424,7 @@
         '<div class="fa-row"><button type="button" class="fa-btn fa-ghost" id="ex-download">Download protocol (.md)</button>' +
         '<button type="button" class="fa-btn fa-ghost" id="ex-save">Save to ledger</button></div>' +
         '<div class="fa-msg" id="ex-save-msg" role="status" aria-live="polite"></div>' +
-        nextStep("#mod-diagnostics", "Check what a diagnostic signal would need to prove →");
+        nextStep("#diagnostics", "Check what a diagnostic signal would need to prove →");
       msg("ex-msg", "Protocol built: n = " + r.nPerGroup + "/group, controls " + ctlDone + "/" + ctl.length + ", cost/risk " + riskDone + "/" + risk.length + ".", "ok");
       $("ex-download").addEventListener("click", function () { download("experiment-protocol.md", md, "text/markdown"); });
       $("ex-save").addEventListener("click", function () {
@@ -466,7 +466,7 @@
         var meta = { prev: ["Prevalence in tested population (%)", 1], sens: ["Sensitivity (%)", 90], spec: ["Specificity (%)", 95] }[k];
         return '<label for="dg-' + k + '" style="margin-top:14px">' + meta[0] +
           '<span class="fa-slider"><input type="range" id="dg-' + k + '-range" min="0.01" max="100" step="0.01" value="' + meta[1] +
-          '" aria-label="' + meta[0] + ' slider"><input type="number" id="dg-' + k + '" min="0.01" max="100" step="0.01" value="' + meta[1] + '"></span></label>';
+          '" aria-label="' + meta[0] + ' slider"><input type="number" aria-label="' + meta[0] + '" id="dg-' + k + '" min="0.01" max="100" step="0.01" value="' + meta[1] + '"></span></label>';
       }).join("") +
       '<p class="fa-formula" style="margin-top:16px">PPV = Se·P / (Se·P + (1−Sp)·(1−P)) &nbsp;·&nbsp; NPV = Sp·(1−P) / (Sp·(1−P) + (1−Se)·P)</p>' +
       '<div id="dg-calc" aria-live="polite"></div>' +

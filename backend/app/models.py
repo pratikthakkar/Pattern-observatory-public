@@ -50,11 +50,11 @@ class ExpertRequest(RecordMixin, Base):
     __tablename__ = "expert_requests"
 
 
-# route slug -> model
 class MonetisationRequest(RecordMixin, Base):
     __tablename__ = "monetisation_requests"
 
 
+# route slug -> model (all 7 CRUD resources, incl. monetisation-requests)
 RESOURCES = {
     "audits": Audit,
     "ledger": LedgerEntry,

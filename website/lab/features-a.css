@@ -1,6 +1,4 @@
-/* Pattern Observatory Audit Lab v1 — features-a (modules 1, 4, 10)
-   Scoped .fa-* styles. Uses existing navy/teal/gold variables from style.css
-   with fallbacks so this file also works standalone. No global resets. */
+
 .fa{--fa-navy:var(--navy,#06182e);--fa-card:var(--card,#0d2c4d);--fa-teal:var(--teal,#37c8b4);
   --fa-gold:var(--gold,#f2c14e);--fa-text:var(--text,#eaf4f4);--fa-muted:var(--muted,#a9c4cf);
   --fa-line:var(--line,#1d4a66);--fa-bad:var(--bad,#ff8a7a);--fa-good:var(--good,#5ee6a8);
@@ -26,7 +24,7 @@
 .fa .fa-check{display:flex;gap:10px;align-items:flex-start;font-weight:500;padding:6px 0;cursor:pointer}
 .fa .fa-check input{width:20px;height:20px;flex:none;margin-top:2px;accent-color:var(--fa-teal)}
 .fa .fa-row{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:16px}
-.fa .fa-btn{display:inline-block;padding:12px 22px;border-radius:999px;font-weight:800;border:0;
+.fa .fa-btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:12px 22px;border-radius:999px;font-weight:800;border:0;
   cursor:pointer;font:inherit;font-size:1rem;transition:transform .15s ease,filter .15s ease}
 .fa .fa-btn:hover{transform:translateY(-1px);filter:brightness(1.07)}
 .fa .fa-btn:active{transform:translateY(0)}

@@ -1,1 +1,123 @@
-{"apiVersion":"v1","kind":"modules","modules":[{"dataNeeded":"More public cohorts, DepMap/CCLE, ctDNA study registry — licence-checked.","monetisation":"Free core; paid team workspaces/reports later.","name":"Cancer Data Atlas","now":"Aggregate TCGA evidence registry above; per-cancer explorer.","safetyGate":"Aggregate only; provenance + uncertainty on every number.","status":"live","v0Label":"LIVE IN V0"},{"dataNeeded":"Community cases, scored leaderboards by reasoning quality.","monetisation":"Free; paid cohorts/workshops later.","name":"Simulation Arena","now":"Benchmark cases + observability simulator above.","safetyGate":"Synthetic labelled; never clinical prediction.","status":"live","v0Label":"LIVE IN V0"},{"dataNeeded":"Accounts, versioned verdicts, corrections, team review.","monetisation":"Paid team workspace is the main later revenue.","name":"Lab Notebook OS / Audit Ledger","now":"Browser ledger with export/import JSON above.","safetyGate":"No patient data; audit trail immutable by design later.","status":"live","v0Label":"LIVE IN V0"},{"dataNeeded":"Assay templates, control checklists, cost/power calculators from real quotes.","monetisation":"Paid reports / team tier.","name":"Experiment Designer","now":"Audit form already forces falsification + controls.","safetyGate":"No lab work without safety, ethics and expert review.","status":"gated","v0Label":"NEXT"},{"dataNeeded":"Paper claim extraction with source-linked verdicts.","monetisation":"Paid audits for teams; free public audits build trust.","name":"Paper Audit Engine","now":"Checklist seed: claim, data, controls, uncertainty, falsification.","safetyGate":"No defamation: evidence-linked, right of reply.","status":"gated","v0Label":"NEXT"},{"dataNeeded":"Public ageing datasets: stem-cell, senescence, epigenetic clocks — aggregate only.","monetisation":"Course/community bundle.","name":"Ageing Platform Monitor","now":"Lesson 8 stamp question seeded in ledger.","safetyGate":"No longevity product claims without validation.","status":"gated","v0Label":"NEXT"},{"dataNeeded":"Cancer Biology for Engineers: lessons + benchmark + audited project.","monetisation":"Paid cohort/certificate; free lessons stay free.","name":"Course + Certification","now":"25-lesson map exists on main site; Audit Lab is the practical.","safetyGate":"Certificate = audit skill, never medical qualification.","status":"gated","v0Label":"NEXT"},{"dataNeeded":"Benchmark/evidence/audit-scoring API with keys and rate limits.","monetisation":"Usage-based team pricing.","name":"API","now":"Snapshot JSON/CSV + scoring rubric are API-shaped already.","safetyGate":"Versioned data, provenance in every response.","status":"gated","v0Label":"LATER"},{"dataNeeded":"Verified biologists/doctors/engineers review audits.","monetisation":"Review fees, platform share.","name":"Expert Review Marketplace","now":"Not built. Governance first.","safetyGate":"Conflict disclosure, credentials, no patient advice.","status":"gated","v0Label":"LATER"},{"dataNeeded":"Partner labs, validated assays, regulatory path.","monetisation":"Partner/enterprise licensing.","name":"Diagnostics Research Copilot","now":"Not built. Research copilot only, with partners.","safetyGate":"Hard gate: validation, governance, regulation before any diagnostic use.","status":"gated","v0Label":"LATER"}],"source":"Extracted from website/lab/app.js MODULES()","statusLegend":{"gated":"Next/Later — not built as a live service; governance/validation gates apply","live":"Live in v0"}}
+{
+ "apiVersion": "v1",
+ "counts": {
+  "gated": 3,
+  "live": 7,
+  "total": 10
+ },
+ "dataVersion": "modules-v1",
+ "kind": "modules",
+ "modules": [
+  {
+   "availability": "live-local-v1",
+   "dataNeeded": "More public cohorts, DepMap/CCLE, ctDNA study registry — licence-checked.",
+   "label": "LIVE IN V1 (local)",
+   "monetisation": "Free core; paid team workspaces/reports later.",
+   "name": "Cancer Data Atlas",
+   "now": "Real cBioPortal/TCGA aggregate (32 studies, 10,967 samples), search/filter/compare, CSV/JSON download, provenance.",
+   "safetyGate": "Aggregate only; provenance + uncertainty on every number.",
+   "status": "live"
+  },
+  {
+   "availability": "live-local-v1",
+   "dataNeeded": "Community cases, scored leaderboards by reasoning quality.",
+   "label": "LIVE IN V1 (local)",
+   "monetisation": "Free; paid cohorts/workshops later.",
+   "name": "Simulation Arena",
+   "now": "25 traps (10 round 1 + 15 round 2), local scoring; blood observability simulator (synthetic, formulas).",
+   "safetyGate": "Synthetic labelled; never clinical prediction.",
+   "status": "live"
+  },
+  {
+   "availability": "live-local-v1",
+   "dataNeeded": "Accounts, versioned verdicts, corrections, team review.",
+   "label": "LIVE IN V1 (local)",
+   "monetisation": "Paid team workspace is the main later revenue.",
+   "name": "Lab Notebook OS / Audit Ledger",
+   "now": "CRUD, tags/status/filter, corrections history, import/export, module saves merged.",
+   "safetyGate": "No patient data; audit trail immutable by design later.",
+   "status": "live"
+  },
+  {
+   "availability": "live-local-v1",
+   "dataNeeded": "Assay templates, control checklists, cost/power calculators from real quotes.",
+   "label": "LIVE IN V1 (local)",
+   "monetisation": "Paid reports / team tier.",
+   "name": "Experiment Designer",
+   "now": "Controls, power/n calc, go/no-go, protocol export.",
+   "safetyGate": "No lab work without safety, ethics and expert review.",
+   "status": "live"
+  },
+  {
+   "availability": "live-local-v1",
+   "dataNeeded": "Paper claim extraction with source-linked verdicts.",
+   "label": "LIVE IN V1 (local)",
+   "monetisation": "Paid audits for teams; free public audits build trust.",
+   "name": "Paper Audit Engine",
+   "now": "DOI/URL required, transparent rules, red flags, score≠truth, card export, ledger save.",
+   "safetyGate": "No defamation: evidence-linked, right of reply.",
+   "status": "live"
+  },
+  {
+   "availability": "live-local-v1",
+   "dataNeeded": "Public ageing datasets: stem-cell, senescence, epigenetic clocks — aggregate only.",
+   "label": "LIVE IN V1 (local)",
+   "monetisation": "Course/community bundle.",
+   "name": "Ageing Platform Monitor",
+   "now": "Synthetic teaching index labelled, honest empty real-data slots, explainers.",
+   "safetyGate": "No longevity product claims without validation.",
+   "status": "live"
+  },
+  {
+   "availability": "live-local-v1",
+   "dataNeeded": "Cancer Biology for Engineers: lessons + benchmark + audited project.",
+   "label": "LIVE IN V1 (local)",
+   "monetisation": "Paid cohort/certificate; free lessons stay free.",
+   "name": "Course + Certification",
+   "now": "25 lessons Wave 1-5, 15 quizzes, progress local, non-accredited certificate.",
+   "safetyGate": "Certificate = audit skill, never medical qualification.",
+   "status": "live"
+  },
+  {
+   "availability": "gated",
+   "dataNeeded": "Benchmark/evidence/audit-scoring API with keys and rate limits, once deployment is approved.",
+   "label": "GATED / STATIC + LOCAL BACKEND",
+   "monetisation": "Usage-based team pricing later; no payments live.",
+   "name": "API",
+   "now": "Static api/*.json + OpenAPI + docs; backend/ FastAPI/SQLAlchemy/Postgres-ready, CRUD incl. monetisation-requests, API-key auth-ready, CORS/security headers/rate limit, tests. Not deployed.",
+   "safetyGate": "Versioned data, provenance in every response; deployment needs separate approval.",
+   "status": "gated"
+  },
+  {
+   "availability": "gated",
+   "dataNeeded": "Verified biologists/doctors/engineers review audits.",
+   "label": "GATED / LOCAL PREVIEW",
+   "monetisation": "Review fees, platform share — not live.",
+   "name": "Expert Review Marketplace",
+   "now": "Builder/template/matching preview/workflow local only; no fake experts. Invites/payments need approval.",
+   "safetyGate": "Conflict disclosure, credentials, no patient advice.",
+   "status": "gated"
+  },
+  {
+   "availability": "gated",
+   "dataNeeded": "Partner labs, validated assays, regulatory path.",
+   "label": "GATED / RESEARCH ONLY",
+   "monetisation": "Partner/enterprise licensing later; no payments live.",
+   "name": "Diagnostics Research Copilot",
+   "now": "Research-only PPV/NPV calculator, validation/governance gates. No diagnosis/treatment/patient data.",
+   "safetyGate": "Hard gate: validation, governance, regulation before any diagnostic use.",
+   "status": "gated"
+  }
+ ],
+ "provenance": {
+  "deployment": "local-only; not deployed",
+  "generatedFrom": "website/lab/app.js MODULES() + website/lab/README.md",
+  "updatedAt": "2026-12-28"
+ },
+ "schemaVersion": "1.0",
+ "source": "website/lab/app.js MODULES() reconciled with website/lab/README.md v1 module list",
+ "statusLegend": {
+  "gated": "Gated: local builder/preview only — invites, payments, diagnostics or public service need separate approval and governance",
+  "live": "Live in v1 locally (static-first in browser; not deployed publicly)"
+ }
+}

@@ -1,0 +1,3 @@
+/* loop17: reuse expand-block */
+#interaction17 input,#verification17 input{max-width:220px}
+#leakage17 label{display:block;margin:.45rem 0}

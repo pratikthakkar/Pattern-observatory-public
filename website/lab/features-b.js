@@ -34,7 +34,7 @@
   function ageing(root) {
     root.classList.add("fb");
     root.innerHTML =
-      '<p class="eyebrow">6 · Ageing Platform Monitor</p><h2>Ageing is a platform problem — measure it honestly</h2>' +
+      '<p class="eyebrow">6 · Ageing Platform Monitor</p><h3>Ageing is a platform problem — measure it honestly</h3>' +
       '<p class="fb-lead">Cancer is an instruction problem; ageing is the platform wearing down. This monitor teaches the five signal families — it does <b>not</b> measure you, and no real dataset is connected yet.</p>' +
       '<p class="fb-warn"><span class="tag syn">SYNTHETIC / TEACHING ONLY</span> Every number below comes from sliders <b>you</b> move. Nothing here is a measurement, a diagnosis, or a longevity claim.</p>' +
       '<div class="fb-grid">' + AGE.map(function (a) {
@@ -77,9 +77,9 @@
   /* ---------- 7 · Expert Review Marketplace (gated) ---------- */
   function expert(root) {
     root.classList.add("fb");
-    var saved = store("po-expert-request") || {};
+    var saved = store("po-expert-request"); if (!saved || typeof saved !== "object" || Array.isArray(saved)) saved = {};
     root.innerHTML =
-      '<p class="eyebrow">7 · Expert Review Marketplace — gated</p><h2>Ask for an expert audit — safely</h2>' +
+      '<p class="eyebrow">7 · Expert Review Marketplace — gated</p><h3>Ask for an expert audit — safely</h3>' +
       '<p class="fb-lead">Build a review request and preview how matching <i>would</i> be scored. There are <b>no listed experts here</b>, nobody is contacted, and no payment can happen from this page.</p>' +
       '<ol class="fb-steps" id="fb-ex-steps"><li aria-current="step">1 · Draft</li><li>2 · Ready</li><li>3 · Gated: invites &amp; payments need approval</li></ol>' +
       '<form id="fb-ex-form" novalidate><div class="fb-two"><div class="panel"><h3>Review request</h3>' +
@@ -101,6 +101,7 @@
       '<button type="button" class="btn ghost" id="fb-ex-export">Export request JSON</button>' +
       '<a class="btn ghost" href="#mod-course">Next: Course ↓</a></div>' +
       '<p class="fb-warn"><b>Gated:</b> moving past “Ready” — inviting any real expert or paying anyone — needs explicit approval outside this page. This module never contacts or charges anyone.</p></form>';
+    if (saved.template && typeof saved.template === "object") { $("#fb-ex-rname", root).value = saved.template.label || ""; $("#fb-ex-rexp", root).value = saved.template.expertise || ""; $("#fb-ex-rtopic", root).value = saved.template.topics || ""; if (saved.template.availability) $("#fb-ex-ravail", root).value = saved.template.availability; if (saved.template.budget) $("#fb-ex-rbudget", root).value = saved.template.budget; }
     if (saved.budget) $("#fb-ex-budget", root).value = saved.budget;
     if (saved.timeline) $("#fb-ex-timeline", root).value = saved.timeline;
     var stage = saved.stage === "Ready" ? "Ready" : "Draft";
@@ -169,10 +170,10 @@
   ];
   function course(root) {
     root.classList.add("fb"); root.id = root.id || "mod-course";
-    var done = store("po-course-progress") || {}, answers = store("po-course-quiz") || {};
+    var done = store("po-course-progress"), answers = store("po-course-quiz"); if (!done || typeof done !== "object" || Array.isArray(done)) done = {}; if (!answers || typeof answers !== "object" || Array.isArray(answers)) answers = {};
     var flat = []; WAVES.forEach(function (w, wi) { w[1].forEach(function (t, li) { flat.push({ n: wi * 5 + li + 1, wave: wi, title: t }); }); });
     root.innerHTML =
-      '<p class="eyebrow">8 · Course + Certification</p><h2>Cancer Biology for Engineers — 25 lessons, 5 waves</h2>' +
+      '<p class="eyebrow">8 · Course + Certification</p><h3>Cancer Biology for Engineers — 25 lessons, 5 waves</h3>' +
       '<p class="fb-lead">Watch on the <a href="../#lessons">lessons page ↗</a>, tick each lesson here, and answer one research-style quiz per wave. Progress is stored only in this browser unless a backend is connected.</p>' +
       '<div class="panel"><div class="fb-meter-row"><h3>Your progress</h3><b id="fb-co-pct">0%</b></div><div id="fb-co-bar"></div>' +
       '<div class="fb-next" id="fb-co-next" aria-live="polite"></div>' +
@@ -212,13 +213,13 @@
     }
     function paintQuiz() { QUIZ.forEach(function (w, wi) { w.forEach(function (q, qi) { var key = wi + "-" + qi, f = $("#fb-qf-" + key, root);
       if (answers[key] === undefined) { f.textContent = ""; f.className = "fb-feedback"; }
-      else if (answers[key] === q[2]) { f.textContent = "✓ Correct. " + q[3]; f.className = "fb-feedback fb-ok"; }
-      else { f.textContent = "✗ Not quite. " + q[3]; f.className = "fb-feedback fb-err"; } }); }); }
+      else if (answers[key] === q[2]) { f.textContent = "✓ Correct. " + q[3] + " Falsify it: what evidence would change this answer?"; f.className = "fb-feedback fb-ok"; }
+      else { f.textContent = "✗ Not quite. " + q[3] + " Try again — which option survives that explanation?"; f.className = "fb-feedback fb-err"; } }); }); }
     root.addEventListener("change", function (ev) {
       var t = ev.target;
       if (t.matches("[data-lesson]")) { done[t.getAttribute("data-lesson")] = t.checked; store("po-course-progress", done); var r = render();
         status($("#fb-co-status", root), t.checked ? "Lesson marked complete — " + r.pct + "% done." + (r.next ? " Next: Lesson " + r.next + "." : " Course complete!") : "Lesson unmarked — " + r.pct + "% done.", true); }
-      if (t.matches('input[type="radio"]')) { answers[t.name.replace("fb-q-", "")] = Number(t.value); store("po-course-quiz", answers); paintQuiz(); render(); }
+      if (t.matches('input[type="radio"]')) { answers[t.name.replace("fb-q-", "")] = Number(t.value); store("po-course-quiz", answers); paintQuiz(); render(); status($("#fb-co-status", root), "Quiz so far: " + quizScore() + " / 15 correct. Explanations are under each question.", true); }
     });
     $("#fb-co-save", root).addEventListener("click", function () { store("po-course-progress", done); store("po-course-quiz", answers);
       sync("/api/course-progress", { completedLessons: Object.keys(done).filter(function (k) { return done[k]; }).map(Number), quizAnswers: answers, quizScore: quizScore(), progressPct: render().pct }, $("#fb-co-status", root), "Progress saved."); });

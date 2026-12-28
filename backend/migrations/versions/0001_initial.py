@@ -8,7 +8,7 @@ branch_labels = None
 depends_on = None
 
 TABLES = ["audits", "ledger_entries", "paper_audits", "experiments",
-          "course_progress", "expert_requests"]
+          "course_progress", "expert_requests", "monetisation_requests"]
 
 
 def upgrade() -> None:

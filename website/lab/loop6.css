@@ -1,0 +1,6 @@
+/* Loop 6 */
+#coDeletionExplorer select,#coDeletionExplorer button,#calibrationCompare button{min-height:44px}
+#coDeletionExplorer .tablewrap,#calibrationCompare .tablewrap{overflow-x:auto}
+#coDeletionExplorer table,#calibrationCompare table{border-collapse:collapse;min-width:560px}
+#coDeletionExplorer th,#coDeletionExplorer td,#calibrationCompare th,#calibrationCompare td{padding:.45rem .6rem;text-align:left;border-bottom:1px solid var(--line,#2a4a5a)}
+@media(max-width:640px){#coDeletionExplorer table,#calibrationCompare table{min-width:480px}}

@@ -1,0 +1,6 @@
+/* Iteration 4 expansion */
+.expand-block{margin-top:1.4rem}
+.expand-block>h3{margin-bottom:.3rem}
+#arenaRound3{margin-top:1.4rem}
+#r3q{min-height:44px}
+@media (max-width:640px){.expand-block .grid{grid-template-columns:1fr}}

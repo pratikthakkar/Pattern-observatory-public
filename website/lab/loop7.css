@@ -1,0 +1,4 @@
+.lazy-panel{border:1px dashed var(--gold,#c9a227)}
+.fresh-cal fieldset{margin:.7rem 0}
+.fresh-cal .tag{margin-left:.4rem}
+@media(max-width:640px){.lazy-panel .btn{width:100%}}

@@ -1,0 +1,6 @@
+/* Loop 5 */
+.cal-case{margin:.8rem 0;padding:.8rem;border:1px solid var(--line,#2a4a5a);border-radius:12px}
+.cal-case label{display:inline-block;margin:.3rem .8rem .3rem 0}
+.cal-case input,.cal-case select{min-height:44px}
+#ageProvForm input,#ageProvForm textarea{min-height:44px}
+@media(max-width:640px){.cal-case label{display:block}}
